@@ -11,7 +11,7 @@
     "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -33,7 +33,8 @@
       "title": "Verifica un servidor MCP y sus tareas largas | Agent Lab",
       "description": "Aprende a detectar incompatibilidades de versión y a seguir una tarea que sigue en marcha después de la primera respuesta.",
       "url": "https://agent-guide-claude-codex.com/mcp-avanzado",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Verifica un servidor MCP y sus tareas largas | Agent Lab",

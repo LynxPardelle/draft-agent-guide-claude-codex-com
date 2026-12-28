@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Skills, paso a paso | Agent Lab",
       "description": "Una skill es una receta que el agente puede consultar cuando reconoce una tarea. Empieza con algo que ya sabes revisar tú mismo.",
       "url": "https://agent-guide-claude-codex.com/skills-recomendados",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Skills, paso a paso | Agent Lab",

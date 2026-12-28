@@ -1753,7 +1753,7 @@
       "config": {
         "id": "material",
         "text": "Abrir el guion del tutor en Markdown  ↗",
-        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/materiales/tutor.md",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/tutor.md",
         "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
         "styles": {
           "minWidth": "0",
@@ -1777,7 +1777,7 @@
       "config": {
         "id": "readable",
         "text": "Versión en texto para tu IA  ↗",
-        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/materiales/lecciones/mejora-tu-entorno.md",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/lecciones/mejora-tu-entorno.md",
         "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
         "styles": {
           "minWidth": "0",

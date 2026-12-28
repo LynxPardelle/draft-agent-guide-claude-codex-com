@@ -11,7 +11,7 @@
     "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -33,7 +33,8 @@
       "title": "Cómo pasar una tarea a otro agente | Agent Lab",
       "description": "Escribe un relevo que permita continuar en otra sesión sin repetir la investigación ni perder cambios de otra persona.",
       "url": "https://agent-guide-claude-codex.com/handoffs-coordinacion",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Cómo pasar una tarea a otro agente | Agent Lab",

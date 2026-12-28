@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Elige entre una skill, una app y un complemento | Agent Lab",
       "description": "Prepara un resumen de cambios sin conectar más servicios de los necesarios. Comprueba qué puede hacer tu agente en la interfaz que tienes abierta.",
       "url": "https://agent-guide-claude-codex.com/apps-complementos",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Elige entre una skill, una app y un complemento | Agent Lab",

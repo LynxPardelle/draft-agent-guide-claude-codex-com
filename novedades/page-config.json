@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Qué cambió en Claude Code y Codex | Agent Lab",
       "description": "Edición del 28 de diciembre de 2026. Estas son las novedades que cambian cómo trabajamos, con la versión de referencia y una prueba para tu equipo.",
       "url": "https://agent-guide-claude-codex.com/novedades",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Qué cambió en Claude Code y Codex | Agent Lab",

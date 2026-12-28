@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Claude Code desde el teléfono o la nube | Agent Lab",
       "description": "Elige dónde se ejecutará tu tarea. Puedes continuar una sesión que depende de tu computadora o iniciar otra en la nube para trabajar con la laptop cerrada.",
       "url": "https://agent-guide-claude-codex.com/claude-remoto",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Claude Code desde el teléfono o la nube | Agent Lab",

@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Reparte una revisión entre dos agentes | Agent Lab",
       "description": "Un agente comprueba los destinos de los enlaces. Otro intenta recorrer la página con teclado. Aprende a combinar sus hallazgos y a evitar ediciones incompatibles.",
       "url": "https://agent-guide-claude-codex.com/codex-paralelo",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Reparte una revisión entre dos agentes | Agent Lab",

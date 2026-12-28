@@ -11,7 +11,7 @@
     "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -33,7 +33,8 @@
       "title": "Pide una acción y comprueba el resultado | Agent Lab",
       "description": "Averigua si queda lugar en un taller sin reservar una plaza por accidente. Reconoce qué hizo el agente y qué falta comprobar.",
       "url": "https://agent-guide-claude-codex.com/tool-use",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Pide una acción y comprueba el resultado | Agent Lab",

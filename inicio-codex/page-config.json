@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Tu primera tarea con Codex | Agent Lab",
       "description": "Encuentra un fallo en una página de práctica, pide un cambio pequeño y aprende a distinguir una revisión del código de una prueba en el navegador.",
       "url": "https://agent-guide-claude-codex.com/inicio-codex",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Tu primera tarea con Codex | Agent Lab",

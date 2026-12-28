@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Qué skill elegir para cada trabajo | Agent Lab",
       "description": "Estas son tareas de nuestro flujo habitual. Los nombres describen ejemplos que puedes crear. Comprueba cuáles tienes disponibles antes de pedir una por su nombre.",
       "url": "https://agent-guide-claude-codex.com/skills-recomendados-casos",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Qué skill elegir para cada trabajo | Agent Lab",

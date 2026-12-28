@@ -11,7 +11,7 @@
     "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -33,7 +33,8 @@
       "title": "Cómo saber si tu agente mejoró | Agent Lab",
       "description": "Crea una pequeña evaluación con casos normales, incompletos y contradictorios. Usa la misma prueba después de cambiar una instrucción.",
       "url": "https://agent-guide-claude-codex.com/evaluaciones",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Cómo saber si tu agente mejoró | Agent Lab",
