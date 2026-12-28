@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Convierte la guía en tu tutor de IA | Agent Lab",
       "description": "Comparte una lección con tu agente, resuelve un ejercicio a tu ritmo y llévate una recomendación que puedas comprobar en una sesión nueva.",
       "url": "https://agent-guide-claude-codex.com/tutor-ia",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Convierte la guía en tu tutor de IA | Agent Lab",

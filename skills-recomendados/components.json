@@ -1441,7 +1441,7 @@
       "config": {
         "id": "material",
         "text": "Abrir el archivo SKILL.md  ↗",
-        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/materiales/contrastar-anuncio/SKILL.md",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/contrastar-anuncio/SKILL.md",
         "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
         "styles": {
           "minWidth": "0",
@@ -1465,7 +1465,7 @@
       "config": {
         "id": "readable",
         "text": "Versión en texto para tu IA  ↗",
-        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/materiales/lecciones/skills-recomendados.md",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/lecciones/skills-recomendados.md",
         "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
         "styles": {
           "minWidth": "0",

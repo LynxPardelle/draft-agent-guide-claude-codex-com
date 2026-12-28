@@ -11,7 +11,7 @@
     "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -33,7 +33,8 @@
       "title": "Tu primer encargo a un agente | Agent Lab",
       "description": "Convierte una petición imprecisa en un resultado que puedas comprobar, incluso si nunca has programado.",
       "url": "https://agent-guide-claude-codex.com/fundamentos",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Tu primer encargo a un agente | Agent Lab",

@@ -8,6 +8,6 @@ This directory holds the lesson source and the native Zoolanding component gener
 - `repaso.mjs` holds the ten review decks.
 - `build.mjs` creates the course, search index, native interactions and companion resources under [materiales](../../materiales/tutor.md).
 
-Before another edition, check vendor changelogs, eligibility and installation paths again. Update the date and examples together. When a lesson changes, compare its code blocks with the generated Markdown and review relevant examples with both positive and negative cases. The text links currently point to the public test branch. Revisit their version before any separate production promotion.
+Before another edition, check vendor changelogs, eligibility and installation paths again. Update the date and examples together. When a lesson changes, compare its code blocks with the generated Markdown and review relevant examples with both positive and negative cases. Text links refer to the public main branch. Check them against the published edition after promotion.
 
 Browser review includes direct URLs on desktop and mobile, search by typing and choosing a result, the answer and hint controls, a diagram dialog, the diagnostic choices, checklist completion and navigating between review decks. All interactive state is scoped to the current page.

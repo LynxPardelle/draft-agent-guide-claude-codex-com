@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "De una ficha a un artículo verificable | Agent Lab",
       "description": "Prepara una nota sobre un taller ficticio. Aprende a detectar afirmaciones inventadas y a revisar la portada tanto en el listado como en el artículo.",
       "url": "https://agent-guide-claude-codex.com/caso-editorial",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "De una ficha a un artículo verificable | Agent Lab",

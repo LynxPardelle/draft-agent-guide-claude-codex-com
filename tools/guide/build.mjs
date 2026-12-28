@@ -41,7 +41,7 @@ const homeSummary =
 const indexSummary =
   'Elige una lección o sigue el curso en orden. Cada práctica incluye un ejemplo que puedes probar y una respuesta para comparar.';
 const docs =
-  'https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/materiales/';
+  'https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/';
 const ink = '#211c30',
   purple = '#5633b4',
   dim = '#514d60',
@@ -1122,14 +1122,14 @@ function buildPage(pageId) {
     ...meta,
     rootIds,
     modalRootIds: modalIds,
-    metadata: { status: 'study-draft', source: 'Agent Lab · ' + edition },
+    metadata: { status: 'published', source: 'Agent Lab · ' + edition },
     seo: {
       title: seoTitle,
       description,
       keywords: site.site.seo.keywords,
       robots: site.site.seo.robots,
       canonical,
-      openGraph: { title: seoTitle, description, url: canonical, type: 'website' },
+      openGraph: { title: seoTitle, description, url: canonical, type: 'website', image: cdn + 'lynx-guide-welcome.webp' },
       twitter: { title: seoTitle, description, card: 'summary' },
     },
     structuredData: {
@@ -1273,4 +1273,29 @@ console.log(
     ' lessons, ' +
     repaso.flatMap((g) => g.cards).length +
     ' flashcards',
+);
+
+write(
+  'materiales/README.md',
+  [
+    '# Agent Lab · Claude Code y Codex',
+    'Guía en español · ' + edition + ' · ' + order.length + ' lecciones',
+    'Aprende a pedir ayuda a un agente, comprobar sus resultados y crear habilidades reutilizables. Elige un tema o empieza con el primer ejercicio. Puedes hacerlo sin instalar nada.',
+    '**[Empezar en cinco minutos](lecciones/primera-practica.md)**  ·  [Estudiar con tu IA](tutor.md)  ·  [Novedades](lecciones/novedades.md)',
+    ...groups.map((group, index) =>
+      [
+        '## ' + pad(index + 1) + ' · ' + group.title,
+        group.description,
+        group.slugs.map((id) => '- [' + title(id) + '](lecciones/' + id + '.md)').join('\n'),
+      ].join('\n\n')
+    ),
+    '## Cuatro habilidades para probar',
+    'Lee cada archivo antes de usarlo. Las lecciones explican cómo probarlo en una copia de práctica.',
+    [
+      '- [Revisar enlaces en Claude Code](claude/revisar-anclas/SKILL.md)',
+      '- [Revisar enlaces en Codex](codex/revisar-anclas/SKILL.md)',
+      '- [Contrastar un anuncio con su fuente](contrastar-anuncio/SKILL.md)',
+      '- [Usar un tutor de agentes](tutor-de-agentes/SKILL.md)',
+    ].join('\n'),
+  ].join('\n\n'),
 );

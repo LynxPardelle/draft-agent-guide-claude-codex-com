@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Índice de estudio | Agent Lab",
       "description": "Elige una lección o sigue el curso en orden. Cada práctica incluye un ejemplo que puedes probar y una respuesta para comparar.",
       "url": "https://agent-guide-claude-codex.com/indice",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Índice de estudio | Agent Lab",

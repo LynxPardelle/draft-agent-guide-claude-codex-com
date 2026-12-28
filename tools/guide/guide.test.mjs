@@ -12,7 +12,7 @@ const json = (p) => JSON.parse(read(p));
 const { routes } = json('site-config.json');
 const paths = new Set(routes.map((r) => r.path));
 const lessons = groups.flatMap((g) => g.slugs);
-const raw = 'https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/';
+const raw = 'https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/';
 
 test('The index and tutor both reach every lesson', () => {
   assert.equal(paths.size, lessons.length + 2);
@@ -58,4 +58,13 @@ test('Each card has an answer and a distinct question', () => {
   assert.equal(new Set(all.map((c) => c[0])).size, 100);
   assert(all.every(([q, a]) => q.trim() && a.trim()));
   assert(repaso.every((g) => g.cards.length === 10));
+});
+
+test('The public reading edition links to every lesson and sample skill', () => {
+  const index = read('materiales/README.md');
+  const destinations = new Set(Array.from(index.matchAll(/\]\(([^)]+)\)/g), match => match[1]));
+  for (const id of lessons) assert(destinations.has('lecciones/' + id + '.md'));
+  assert.equal([...destinations].filter(k => k.endsWith('SKILL.md')).length, 4);
+  for (const destination of destinations) assert(read('materiales/' + destination).trim().length > 100);
+  assert.equal(json('site-config.json').runtime.analytics.enabled, true);
 });

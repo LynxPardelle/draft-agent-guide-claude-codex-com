@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Tu primera práctica, sin instalar nada | Agent Lab",
       "description": "En cinco minutos puedes descubrir si tu asistente distingue un dato de una suposición. Usa cualquier chat o resuelve el caso en papel.",
       "url": "https://agent-guide-claude-codex.com/primera-practica",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Tu primera práctica, sin instalar nada | Agent Lab",

@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Tarjetas de repaso | Agent Lab",
       "description": "Elige un tema, responde en voz alta y comprueba tu razonamiento. Cambia de tarjeta cuando puedas justificar tu respuesta con un ejemplo.",
       "url": "https://agent-guide-claude-codex.com/flashcards",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Tarjetas de repaso | Agent Lab",

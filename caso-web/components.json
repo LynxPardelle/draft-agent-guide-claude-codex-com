@@ -1504,7 +1504,7 @@
       "config": {
         "id": "readable",
         "text": "Versión en texto para tu IA  ↗",
-        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/test/materiales/lecciones/caso-web.md",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/lecciones/caso-web.md",
         "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
         "styles": {
           "minWidth": "0",

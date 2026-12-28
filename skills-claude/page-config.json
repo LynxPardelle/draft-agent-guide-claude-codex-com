@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Crea una skill para revisar enlaces | Agent Lab",
       "description": "Convierte una revisión repetitiva en un comando de Claude Code. Prueba cuándo debe activarse y qué hacer si se equivoca.",
       "url": "https://agent-guide-claude-codex.com/skills-claude",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Crea una skill para revisar enlaces | Agent Lab",

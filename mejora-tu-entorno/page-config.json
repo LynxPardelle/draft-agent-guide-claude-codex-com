@@ -9,7 +9,7 @@
   ],
   "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
+    "status": "published",
     "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
@@ -31,7 +31,8 @@
       "title": "Mejora tu agente con una prueba antes y después | Agent Lab",
       "description": "Descubre si tu problema se resuelve con un mensaje más claro, una regla de proyecto o una skill. Comprueba el efecto antes de conservar el cambio.",
       "url": "https://agent-guide-claude-codex.com/mejora-tu-entorno",
-      "type": "website"
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
     "twitter": {
       "title": "Mejora tu agente con una prueba antes y después | Agent Lab",
