@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "inicio-claude-code",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Tu primera sesión con Claude Code | Agent Lab",
+    "description": "Abre un proyecto de prueba y descubre si su enlace hace lo que promete. Aprenderás a separar lo que Claude leyó de lo que logró comprobar.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/inicio-claude-code",
+    "openGraph": {
+      "title": "Tu primera sesión con Claude Code | Agent Lab",
+      "description": "Abre un proyecto de prueba y descubre si su enlace hace lo que promete. Aprenderás a separar lo que Claude leyó de lo que logró comprobar.",
+      "url": "https://agent-guide-claude-codex.com/inicio-claude-code",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Tu primera sesión con Claude Code | Agent Lab",
+      "description": "Abre un proyecto de prueba y descubre si su enlace hace lo que promete. Aprenderás a separar lo que Claude leyó de lo que logró comprobar.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Tu primera sesión con Claude Code",
+        "description": "Abre un proyecto de prueba y descubre si su enlace hace lo que promete. Aprenderás a separar lo que Claude leyó de lo que logró comprobar.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

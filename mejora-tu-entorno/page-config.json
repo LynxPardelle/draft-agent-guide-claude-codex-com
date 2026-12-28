@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "mejora-tu-entorno",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Mejora tu agente con una prueba antes y después | Agent Lab",
+    "description": "Descubre si tu problema se resuelve con un mensaje más claro, una regla de proyecto o una skill. Comprueba el efecto antes de conservar el cambio.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/mejora-tu-entorno",
+    "openGraph": {
+      "title": "Mejora tu agente con una prueba antes y después | Agent Lab",
+      "description": "Descubre si tu problema se resuelve con un mensaje más claro, una regla de proyecto o una skill. Comprueba el efecto antes de conservar el cambio.",
+      "url": "https://agent-guide-claude-codex.com/mejora-tu-entorno",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Mejora tu agente con una prueba antes y después | Agent Lab",
+      "description": "Descubre si tu problema se resuelve con un mensaje más claro, una regla de proyecto o una skill. Comprueba el efecto antes de conservar el cambio.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Mejora tu agente con una prueba antes y después",
+        "description": "Descubre si tu problema se resuelve con un mensaje más claro, una regla de proyecto o una skill. Comprueba el efecto antes de conservar el cambio.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

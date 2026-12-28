@@ -3,37 +3,53 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "mcp",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
-  "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
-  ],
+  "modalRootIds": [],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "MCP | Claude/Codex Agent Lab",
-    "description": "MCP estandariza cómo una app ofrece contexto, herramientas y prompts reutilizables a un modelo. La decisión clave es elegir el primitive correcto, declarar permisos y probar el servidor antes de conectarlo a trabajo real.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/mcp"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Conecta herramientas con MCP | Agent Lab",
+    "description": "Distingue tres formas de ofrecerle información a un agente. Aprende a descubrir qué tiene conectado antes de añadir un servicio.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/mcp",
+    "openGraph": {
+      "title": "Conecta herramientas con MCP | Agent Lab",
+      "description": "Distingue tres formas de ofrecerle información a un agente. Aprende a descubrir qué tiene conectado antes de añadir un servicio.",
+      "url": "https://agent-guide-claude-codex.com/mcp",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Conecta herramientas con MCP | Agent Lab",
+      "description": "Distingue tres formas de ofrecerle información a un agente. Aprende a descubrir qué tiene conectado antes de añadir un servicio.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Conecta herramientas con MCP",
+        "description": "Distingue tres formas de ofrecerle información a un agente. Aprende a descubrir qué tiene conectado antes de añadir un servicio.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

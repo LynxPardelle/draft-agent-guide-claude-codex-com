@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "novedades",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Qué cambió en Claude Code y Codex | Agent Lab",
+    "description": "Edición del 28 de diciembre de 2026. Estas son las novedades que cambian cómo trabajamos, con la versión de referencia y una prueba para tu equipo.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/novedades",
+    "openGraph": {
+      "title": "Qué cambió en Claude Code y Codex | Agent Lab",
+      "description": "Edición del 28 de diciembre de 2026. Estas son las novedades que cambian cómo trabajamos, con la versión de referencia y una prueba para tu equipo.",
+      "url": "https://agent-guide-claude-codex.com/novedades",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Qué cambió en Claude Code y Codex | Agent Lab",
+      "description": "Edición del 28 de diciembre de 2026. Estas son las novedades que cambian cómo trabajamos, con la versión de referencia y una prueba para tu equipo.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Qué cambió en Claude Code y Codex",
+        "description": "Edición del 28 de diciembre de 2026. Estas son las novedades que cambian cómo trabajamos, con la versión de referencia y una prueba para tu equipo.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

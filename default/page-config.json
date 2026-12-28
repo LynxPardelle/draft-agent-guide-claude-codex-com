@@ -1,49 +1,41 @@
 {
   "version": 1,
-  "pageId": "default",
   "domain": "agent-guide-claude-codex.com",
+  "pageId": "default",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
-  "modalRootIds": [
-    "infoLoopModalRoot",
-    "infoEvalModalRoot",
-    "infoRagModalRoot",
-    "infoMatrixModalRoot",
-    "infoSkillStackModalRoot",
-    "infoSchemaContractModalRoot"
-  ],
+  "modalRootIds": [],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Claude/Codex Agent Lab",
-    "description": "Dashboard de estudio para practicar agentes, workflows, prompting, evaluaciones, tool use, RAG, MCP, Claude Code y Codex.",
+    "title": "Claude Code y Codex | Agent Lab",
+    "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos.",
     "keywords": [
-      "Claude",
+      "Claude Code",
       "Codex",
+      "skills",
       "agentes de IA",
-      "workflows",
       "MCP",
-      "RAG",
-      "evaluaciones",
-      "tool use",
-      "Claude Code"
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
     "robots": "noindex,nofollow",
     "canonical": "https://agent-guide-claude-codex.com/",
     "openGraph": {
-      "title": "Claude/Codex Agent Lab",
-      "description": "Dashboard practico de estudio en espanol para aprender trabajo con agentes y herramientas.",
+      "title": "Claude Code y Codex | Agent Lab",
+      "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos.",
       "url": "https://agent-guide-claude-codex.com/",
       "type": "website"
     },
     "twitter": {
-      "title": "Claude/Codex Agent Lab",
-      "description": "Dashboard practico de estudio en espanol para aprender trabajo con agentes y herramientas.",
+      "title": "Claude Code y Codex | Agent Lab",
+      "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos.",
       "card": "summary"
     }
   },
@@ -52,29 +44,12 @@
       {
         "@context": "https://schema.org",
         "@type": "LearningResource",
-        "name": "Claude/Codex Agent Lab",
-        "description": "Dashboard de estudio para aprender agentes, workflows, tool use, RAG, MCP y evaluaciones.",
-        "learningResourceType": "Study guide",
-        "inLanguage": "es"
+        "name": "Claude Code y Codex",
+        "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
       }
-    ]
-  },
-  "analytics": {
-    "sectionIds": [
-      "ruta",
-      "modulos",
-      "comparador",
-      "laboratorio",
-      "flashcards",
-      "infografias",
-      "seguridad",
-      "fuentes"
-    ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
     ]
   }
 }

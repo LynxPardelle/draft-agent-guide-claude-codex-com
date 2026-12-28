@@ -3,37 +3,53 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "apps-complementos",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
-  "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
-  ],
+  "modalRootIds": [],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Apps Codex | Claude/Codex Agent Lab",
-    "description": "Mapa práctico de complementos, apps y conectores: qué capacidad aportan, cuándo usarlos, cómo revisar permisos y qué equivalentes conceptuales existen en Claude.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/apps-complementos"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Elige entre una skill, una app y un complemento | Agent Lab",
+    "description": "Prepara un resumen de cambios sin conectar más servicios de los necesarios. Comprueba qué puede hacer tu agente en la interfaz que tienes abierta.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/apps-complementos",
+    "openGraph": {
+      "title": "Elige entre una skill, una app y un complemento | Agent Lab",
+      "description": "Prepara un resumen de cambios sin conectar más servicios de los necesarios. Comprueba qué puede hacer tu agente en la interfaz que tienes abierta.",
+      "url": "https://agent-guide-claude-codex.com/apps-complementos",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Elige entre una skill, una app y un complemento | Agent Lab",
+      "description": "Prepara un resumen de cambios sin conectar más servicios de los necesarios. Comprueba qué puede hacer tu agente en la interfaz que tienes abierta.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Elige entre una skill, una app y un complemento",
+        "description": "Prepara un resumen de cambios sin conectar más servicios de los necesarios. Comprueba qué puede hacer tu agente en la interfaz que tienes abierta.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

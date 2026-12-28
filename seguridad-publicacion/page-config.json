@@ -3,37 +3,55 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "seguridad-publicacion",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Seguridad | Claude/Codex Agent Lab",
-    "description": "Antes de hacer público un draft hay que asumir exposición: sin secretos, sin PII, sin capturas con identidad/cuenta, con auditoría pública y con recursos públicos saneados.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/seguridad-publicacion"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Qué revisar antes de compartir un borrador | Agent Lab",
+    "description": "Decide qué puede ver el público, prepara una alternativa cuando haya datos privados y verifica que la versión correcta sea la que se comparte.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/seguridad-publicacion",
+    "openGraph": {
+      "title": "Qué revisar antes de compartir un borrador | Agent Lab",
+      "description": "Decide qué puede ver el público, prepara una alternativa cuando haya datos privados y verifica que la versión correcta sea la que se comparte.",
+      "url": "https://agent-guide-claude-codex.com/seguridad-publicacion",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Qué revisar antes de compartir un borrador | Agent Lab",
+      "description": "Decide qué puede ver el público, prepara una alternativa cuando haya datos privados y verifica que la versión correcta sea la que se comparte.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Qué revisar antes de compartir un borrador",
+        "description": "Decide qué puede ver el público, prepara una alternativa cuando haya datos privados y verifica que la versión correcta sea la que se comparte.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

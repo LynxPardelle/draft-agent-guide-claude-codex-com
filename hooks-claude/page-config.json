@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "hooks-claude",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Tu primer hook en Claude Code | Agent Lab",
+    "description": "Haz que una sesión nueva reciba una consigna de prueba. Aprende a comprobar cuándo se ejecuta un comando automático y cómo retirarlo.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/hooks-claude",
+    "openGraph": {
+      "title": "Tu primer hook en Claude Code | Agent Lab",
+      "description": "Haz que una sesión nueva reciba una consigna de prueba. Aprende a comprobar cuándo se ejecuta un comando automático y cómo retirarlo.",
+      "url": "https://agent-guide-claude-codex.com/hooks-claude",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Tu primer hook en Claude Code | Agent Lab",
+      "description": "Haz que una sesión nueva reciba una consigna de prueba. Aprende a comprobar cuándo se ejecuta un comando automático y cómo retirarlo.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Tu primer hook en Claude Code",
+        "description": "Haz que una sesión nueva reciba una consigna de prueba. Aprende a comprobar cuándo se ejecuta un comando automático y cómo retirarlo.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

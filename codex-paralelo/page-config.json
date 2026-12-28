@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "codex-paralelo",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Reparte una revisión entre dos agentes | Agent Lab",
+    "description": "Un agente comprueba los destinos de los enlaces. Otro intenta recorrer la página con teclado. Aprende a combinar sus hallazgos y a evitar ediciones incompatibles.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/codex-paralelo",
+    "openGraph": {
+      "title": "Reparte una revisión entre dos agentes | Agent Lab",
+      "description": "Un agente comprueba los destinos de los enlaces. Otro intenta recorrer la página con teclado. Aprende a combinar sus hallazgos y a evitar ediciones incompatibles.",
+      "url": "https://agent-guide-claude-codex.com/codex-paralelo",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Reparte una revisión entre dos agentes | Agent Lab",
+      "description": "Un agente comprueba los destinos de los enlaces. Otro intenta recorrer la página con teclado. Aprende a combinar sus hallazgos y a evitar ediciones incompatibles.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Reparte una revisión entre dos agentes",
+        "description": "Un agente comprueba los destinos de los enlaces. Otro intenta recorrer la página con teclado. Aprende a combinar sus hallazgos y a evitar ediciones incompatibles.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

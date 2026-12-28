@@ -3,37 +3,55 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "workflows-agentes",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Workflows | Claude/Codex Agent Lab",
-    "description": "No todo necesita agente. Un workflow fijo es mejor cuando pasos y criterio son conocidos; un agente aporta valor cuando debe explorar, decidir entre rutas o pedir ayuda bajo incertidumbre.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/workflows-agentes"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Cuándo seguir una lista y cuándo explorar | Agent Lab",
+    "description": "Combina una secuencia de pasos conocidos con una investigación acotada para descubrir por qué desapareció la portada de un artículo.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/workflows-agentes",
+    "openGraph": {
+      "title": "Cuándo seguir una lista y cuándo explorar | Agent Lab",
+      "description": "Combina una secuencia de pasos conocidos con una investigación acotada para descubrir por qué desapareció la portada de un artículo.",
+      "url": "https://agent-guide-claude-codex.com/workflows-agentes",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Cuándo seguir una lista y cuándo explorar | Agent Lab",
+      "description": "Combina una secuencia de pasos conocidos con una investigación acotada para descubrir por qué desapareció la portada de un artículo.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Cuándo seguir una lista y cuándo explorar",
+        "description": "Combina una secuencia de pasos conocidos con una investigación acotada para descubrir por qué desapareció la portada de un artículo.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

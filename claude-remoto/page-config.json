@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "claude-remoto",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Claude Code desde el teléfono o la nube | Agent Lab",
+    "description": "Elige dónde se ejecutará tu tarea. Puedes continuar una sesión que depende de tu computadora o iniciar otra en la nube para trabajar con la laptop cerrada.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/claude-remoto",
+    "openGraph": {
+      "title": "Claude Code desde el teléfono o la nube | Agent Lab",
+      "description": "Elige dónde se ejecutará tu tarea. Puedes continuar una sesión que depende de tu computadora o iniciar otra en la nube para trabajar con la laptop cerrada.",
+      "url": "https://agent-guide-claude-codex.com/claude-remoto",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Claude Code desde el teléfono o la nube | Agent Lab",
+      "description": "Elige dónde se ejecutará tu tarea. Puedes continuar una sesión que depende de tu computadora o iniciar otra en la nube para trabajar con la laptop cerrada.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Claude Code desde el teléfono o la nube",
+        "description": "Elige dónde se ejecutará tu tarea. Puedes continuar una sesión que depende de tu computadora o iniciar otra en la nube para trabajar con la laptop cerrada.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}
