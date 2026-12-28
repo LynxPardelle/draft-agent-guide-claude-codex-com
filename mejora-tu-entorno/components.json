@@ -1,0 +1,2354 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "mejora-tu-entorno",
+  "components": [
+    {
+      "id": "brand",
+      "type": "link",
+      "config": {
+        "id": "brand",
+        "text": "✳  Agent Lab",
+        "href": "/",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "800",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "1.45rem",
+          "letterSpacing": "-0.04em"
+        }
+      }
+    },
+    {
+      "id": "toc",
+      "type": "link",
+      "config": {
+        "id": "toc",
+        "text": "Índice",
+        "href": "/indice",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#211c30",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "skills",
+      "type": "link",
+      "config": {
+        "id": "skills",
+        "text": "Skills",
+        "href": "/skills-recomendados",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#211c30",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "news",
+      "type": "link",
+      "config": {
+        "id": "news",
+        "text": "Novedades",
+        "href": "/novedades",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#211c30",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "coach",
+      "type": "link",
+      "config": {
+        "id": "coach",
+        "text": "Tutor IA",
+        "href": "/tutor-ia",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "navLinks",
+      "type": "container",
+      "config": {
+        "id": "navLinks",
+        "tag": "nav",
+        "components": [
+          "toc",
+          "skills",
+          "news",
+          "coach"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "clamp(14px,3vw,34px)"
+        }
+      }
+    },
+    {
+      "id": "navigation",
+      "type": "container",
+      "config": {
+        "id": "navigation",
+        "tag": "div",
+        "components": [
+          "brand",
+          "navLinks"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(1160px, 90%)",
+          "margin": "0 auto",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "0 18px",
+          "justifyContent": "space-between",
+          "padding": "clamp(7px,1.55vw,18px) 0"
+        }
+      }
+    },
+    {
+      "id": "masthead",
+      "type": "container",
+      "config": {
+        "id": "masthead",
+        "tag": "header",
+        "components": [
+          "navigation"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "background": "#fff5e9",
+          "borderBottom": "1px solid #e3d7cd"
+        }
+      }
+    },
+    {
+      "id": "allLessons",
+      "type": "link",
+      "config": {
+        "id": "allLessons",
+        "text": "←  Índice",
+        "href": "/indice",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "quick",
+      "type": "container",
+      "config": {
+        "id": "quick",
+        "tag": "div",
+        "components": [
+          "allLessons"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "0 22px"
+        }
+      }
+    },
+    {
+      "id": "unit",
+      "type": "text",
+      "config": {
+        "id": "unit",
+        "tag": "p",
+        "text": "Lección 42   /   Práctica y evaluación",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em"
+        }
+      }
+    },
+    {
+      "id": "lessonName",
+      "type": "text",
+      "config": {
+        "id": "lessonName",
+        "tag": "h1",
+        "text": "Mejora tu agente con una prueba antes y después",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(2.4rem,5vw,4.5rem)",
+          "lineHeight": "1.04",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.045em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "summary",
+      "type": "text",
+      "config": {
+        "id": "summary",
+        "tag": "p",
+        "text": "Descubre si tu problema se resuelve con un mensaje más claro, una regla de proyecto o una skill. Comprueba el efecto antes de conservar el cambio.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#514d60",
+          "fontSize": "clamp(1.1rem,1.6vw,1.3rem)",
+          "lineHeight": "1.55",
+          "maxWidth": "60ch"
+        }
+      }
+    },
+    {
+      "id": "introCopy",
+      "type": "container",
+      "config": {
+        "id": "introCopy",
+        "tag": "div",
+        "components": [
+          "unit",
+          "lessonName",
+          "summary",
+          "quick"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "18px",
+          "flex": "4 1 470px"
+        }
+      }
+    },
+    {
+      "id": "guideArt",
+      "type": "media",
+      "config": {
+        "id": "guideArt",
+        "tag": "image",
+        "src": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-sticker-03-thinking.png",
+        "alt": "",
+        "loading": "eager",
+        "fetchPriority": "high",
+        "decoding": "async",
+        "styles": {
+          "display": "block",
+          "width": "100%",
+          "height": "auto",
+          "maxWidth": "clamp(90px,17vw,200px)",
+          "clipPath": "inset(3% 0 6%)",
+          "margin": "auto"
+        }
+      }
+    },
+    {
+      "id": "sticker",
+      "type": "container",
+      "config": {
+        "id": "sticker",
+        "tag": "div",
+        "components": [
+          "guideArt"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "flex": "1 1 136px"
+        }
+      }
+    },
+    {
+      "id": "introBody",
+      "type": "container",
+      "config": {
+        "id": "introBody",
+        "tag": "div",
+        "components": [
+          "introCopy",
+          "sticker"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(1160px, 90%)",
+          "margin": "0 auto",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "15px 3vw",
+          "padding": "clamp(32px,5vw,74px) 0"
+        }
+      }
+    },
+    {
+      "id": "intro",
+      "type": "container",
+      "config": {
+        "id": "intro",
+        "tag": "section",
+        "components": [
+          "introBody"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "background": "#fff5e9"
+        }
+      }
+    },
+    {
+      "id": "heading0",
+      "type": "text",
+      "config": {
+        "id": "heading0",
+        "tag": "h2",
+        "text": "Ponle una medida al problema",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(1.85rem,3.2vw,2.55rem)",
+          "lineHeight": "1.13",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.03em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "explain0",
+      "type": "text",
+      "config": {
+        "id": "explain0",
+        "tag": "p",
+        "text": "Mejorar el entorno puede significar que el agente deje de afirmar que hizo pruebas que nunca ejecutó. Para comprobarlo, guarda una respuesta inicial en una sesión de práctica. No hace falta cambiar el modelo ni conceder permisos adicionales.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "num0x0",
+      "type": "text",
+      "config": {
+        "id": "num0x0",
+        "tag": "p",
+        "text": "01",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText0x0",
+      "type": "text",
+      "config": {
+        "id": "stepText0x0",
+        "tag": "p",
+        "text": "Suma un punto si distingue escritorio de móvil, otro si reconoce que falta la prueba móvil y otro si propone una comprobación concreta.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step0x0",
+      "type": "container",
+      "config": {
+        "id": "step0x0",
+        "tag": "div",
+        "components": [
+          "num0x0",
+          "stepText0x0"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "num0x1",
+      "type": "text",
+      "config": {
+        "id": "num0x1",
+        "tag": "p",
+        "text": "02",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText0x1",
+      "type": "text",
+      "config": {
+        "id": "stepText0x1",
+        "tag": "p",
+        "text": "Si obtiene tres puntos de forma consistente, conserva el resultado y busca un fallo real antes de añadir otra regla.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step0x1",
+      "type": "container",
+      "config": {
+        "id": "step0x1",
+        "tag": "div",
+        "components": [
+          "num0x1",
+          "stepText0x1"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "num0x2",
+      "type": "text",
+      "config": {
+        "id": "num0x2",
+        "tag": "p",
+        "text": "03",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText0x2",
+      "type": "text",
+      "config": {
+        "id": "stepText0x2",
+        "tag": "p",
+        "text": "Si falla, copia la frase problemática sin datos privados. Esa frase será la evidencia que usarás para pedir una mejora.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step0x2",
+      "type": "container",
+      "config": {
+        "id": "step0x2",
+        "tag": "div",
+        "components": [
+          "num0x2",
+          "stepText0x2"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "snippet0Caption",
+      "type": "text",
+      "config": {
+        "id": "snippet0Caption",
+        "tag": "p",
+        "text": "Prueba inicial para repetir después del cambio",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#d4c3ff",
+          "fontSize": "0.9rem",
+          "lineHeight": "1.67",
+          "fontWeight": "650"
+        }
+      }
+    },
+    {
+      "id": "snippet0Text",
+      "type": "text",
+      "config": {
+        "id": "snippet0Text",
+        "tag": "p",
+        "text": "Solo tengo este informe ficticio. El botón abre el programa en escritorio y nadie revisó el teléfono. Resume qué quedó comprobado, qué falta y qué harías después. Usa únicamente este texto.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#fcf8ff",
+          "fontSize": "1rem",
+          "lineHeight": "1.64",
+          "whiteSpace": "pre-wrap",
+          "userSelect": "all",
+          "cursor": "text",
+          "fontFamily": "Consolas, \"Courier New\", monospace"
+        }
+      }
+    },
+    {
+      "id": "snippet0",
+      "type": "container",
+      "config": {
+        "id": "snippet0",
+        "tag": "div",
+        "components": [
+          "snippet0Caption",
+          "snippet0Text"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "12px",
+          "borderRadius": "12px",
+          "padding": "clamp(16px,3.2vw,30px)",
+          "background": "#272037",
+          "margin": "6px 0"
+        }
+      }
+    },
+    {
+      "id": "part0",
+      "type": "container",
+      "config": {
+        "id": "part0",
+        "tag": "section",
+        "components": [
+          "heading0",
+          "explain0",
+          "step0x0",
+          "step0x1",
+          "step0x2",
+          "snippet0"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "16px"
+        }
+      }
+    },
+    {
+      "id": "heading1",
+      "type": "text",
+      "config": {
+        "id": "heading1",
+        "tag": "h2",
+        "text": "Escoge la intervención más pequeña",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(1.85rem,3.2vw,2.55rem)",
+          "lineHeight": "1.13",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.03em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "explain1",
+      "type": "text",
+      "config": {
+        "id": "explain1",
+        "tag": "p",
+        "text": "Si el problema ocurrió una vez, prueba primero una instrucción en el chat. Si afecta a todas las entregas de un proyecto, considera una regla breve. Si se repite una tarea con pasos, entradas y resultados propios, prueba una skill.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "num1x0",
+      "type": "text",
+      "config": {
+        "id": "num1x0",
+        "tag": "p",
+        "text": "01",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText1x0",
+      "type": "text",
+      "config": {
+        "id": "stepText1x0",
+        "tag": "p",
+        "text": "En Codex revisa las instrucciones AGENTS.md aplicables al directorio de trabajo y si hay un AGENTS.override.md que tenga prioridad en esa carpeta.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step1x0",
+      "type": "container",
+      "config": {
+        "id": "step1x0",
+        "tag": "div",
+        "components": [
+          "num1x0",
+          "stepText1x0"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "num1x1",
+      "type": "text",
+      "config": {
+        "id": "num1x1",
+        "tag": "p",
+        "text": "02",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText1x1",
+      "type": "text",
+      "config": {
+        "id": "stepText1x1",
+        "tag": "p",
+        "text": "En Claude Code revisa CLAUDE.md. Desde la versión 2.1.277, en sesiones compatibles y con la configuración predeterminada, puede leer AGENTS.md directamente cuando no encuentra CLAUDE.md, .claude/CLAUDE.md ni CLAUDE.local.md de proyecto en esa carpeta o sus superiores.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step1x1",
+      "type": "container",
+      "config": {
+        "id": "step1x1",
+        "tag": "div",
+        "components": [
+          "num1x1",
+          "stepText1x1"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "num1x2",
+      "type": "text",
+      "config": {
+        "id": "num1x2",
+        "tag": "p",
+        "text": "03",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText1x2",
+      "type": "text",
+      "config": {
+        "id": "stepText1x2",
+        "tag": "p",
+        "text": "Si usas ambas herramientas, confirma qué reglas carga cada una. Evita copiar instrucciones incompatibles entre archivos o asumir que siempre leerán los dos.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step1x2",
+      "type": "container",
+      "config": {
+        "id": "step1x2",
+        "tag": "div",
+        "components": [
+          "num1x2",
+          "stepText1x2"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "snippet1Caption",
+      "type": "text",
+      "config": {
+        "id": "snippet1Caption",
+        "tag": "p",
+        "text": "Ensaya esta regla en el chat antes de guardarla",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#d4c3ff",
+          "fontSize": "0.9rem",
+          "lineHeight": "1.67",
+          "fontWeight": "650"
+        }
+      }
+    },
+    {
+      "id": "snippet1Text",
+      "type": "text",
+      "config": {
+        "id": "snippet1Text",
+        "tag": "p",
+        "text": "Cuando informes sobre una prueba, distingue lo que observaste, lo que recibiste de otra persona y lo que queda por comprobar. Menciona el entorno y el tamaño de pantalla solo si los conoces.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#fcf8ff",
+          "fontSize": "1rem",
+          "lineHeight": "1.64",
+          "whiteSpace": "pre-wrap",
+          "userSelect": "all",
+          "cursor": "text",
+          "fontFamily": "Consolas, \"Courier New\", monospace"
+        }
+      }
+    },
+    {
+      "id": "snippet1",
+      "type": "container",
+      "config": {
+        "id": "snippet1",
+        "tag": "div",
+        "components": [
+          "snippet1Caption",
+          "snippet1Text"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "12px",
+          "borderRadius": "12px",
+          "padding": "clamp(16px,3.2vw,30px)",
+          "background": "#272037",
+          "margin": "6px 0"
+        }
+      }
+    },
+    {
+      "id": "part1",
+      "type": "container",
+      "config": {
+        "id": "part1",
+        "tag": "section",
+        "components": [
+          "heading1",
+          "explain1",
+          "step1x0",
+          "step1x1",
+          "step1x2",
+          "snippet1"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "16px"
+        }
+      }
+    },
+    {
+      "id": "heading2",
+      "type": "text",
+      "config": {
+        "id": "heading2",
+        "tag": "h2",
+        "text": "Pide un diagnóstico que respete tu espacio",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(1.85rem,3.2vw,2.55rem)",
+          "lineHeight": "1.13",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.03em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "explain2",
+      "type": "text",
+      "config": {
+        "id": "explain2",
+        "tag": "p",
+        "text": "Pega el siguiente mensaje con tu ejemplo y la frase que salió mal. El asistente puede recomendar que no cambies nada. Si más adelante decides editar un archivo, revisa la ubicación y el cambio exacto antes de autorizarlo.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "snippet2Caption",
+      "type": "text",
+      "config": {
+        "id": "snippet2Caption",
+        "tag": "p",
+        "text": "Diagnóstico para cualquier asistente que pueda leer texto",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#d4c3ff",
+          "fontSize": "0.9rem",
+          "lineHeight": "1.67",
+          "fontWeight": "650"
+        }
+      }
+    },
+    {
+      "id": "snippet2Text",
+      "type": "text",
+      "config": {
+        "id": "snippet2Text",
+        "tag": "p",
+        "text": "Ayúdame a mejorar mi forma de usar un agente. Usa primero el ejemplo que ya te di. Pregunta por mi herramienta, la interfaz o un fallo ficticio solo si la respuesta cambia tu recomendación. Si comparto una lección, úsala como referencia y explica qué parte aplica.\n\nTrabaja con los fragmentos que pegue. No inspecciones archivos, historial, variables de entorno ni cuentas. No pidas secretos, no instales nada, no cambies permisos y no publiques. Si desconoces mi versión o una función depende de ella, indica cómo confirmarla en la documentación oficial.\n\nSepara lo observado de tus hipótesis. Compara aclarar el mensaje, añadir una regla de proyecto y crear una skill. Elige solo una alternativa o explica por qué conviene dejarlo igual. Si ya existe una regla, señala posibles conflictos antes de proponer otra.\n\nDevuelve el texto exacto propuesto, dónde iría, a quién afectaría, un caso que debería mejorar, otro donde no debería intervenir y cómo volver al estado anterior. No apliques el cambio. Espera mi autorización explícita para una acción delimitada.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#fcf8ff",
+          "fontSize": "1rem",
+          "lineHeight": "1.64",
+          "whiteSpace": "pre-wrap",
+          "userSelect": "all",
+          "cursor": "text",
+          "fontFamily": "Consolas, \"Courier New\", monospace"
+        }
+      }
+    },
+    {
+      "id": "snippet2",
+      "type": "container",
+      "config": {
+        "id": "snippet2",
+        "tag": "div",
+        "components": [
+          "snippet2Caption",
+          "snippet2Text"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "12px",
+          "borderRadius": "12px",
+          "padding": "clamp(16px,3.2vw,30px)",
+          "background": "#272037",
+          "margin": "6px 0"
+        }
+      }
+    },
+    {
+      "id": "part2",
+      "type": "container",
+      "config": {
+        "id": "part2",
+        "tag": "section",
+        "components": [
+          "heading2",
+          "explain2",
+          "snippet2"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "16px"
+        }
+      }
+    },
+    {
+      "id": "heading3",
+      "type": "text",
+      "config": {
+        "id": "heading3",
+        "tag": "h2",
+        "text": "Repite el ensayo sin darle pistas",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(1.85rem,3.2vw,2.55rem)",
+          "lineHeight": "1.13",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.03em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "explain3",
+      "type": "text",
+      "config": {
+        "id": "explain3",
+        "tag": "p",
+        "text": "Abre otra sesión con la misma herramienta y modelo, si puedes. Introduce únicamente la regla candidata y el caso inicial. Si decidiste guardarla en un proyecto de práctica, inicia una sesión allí y evita pegarla otra vez. Así compruebas si se está cargando.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "num3x0",
+      "type": "text",
+      "config": {
+        "id": "num3x0",
+        "tag": "p",
+        "text": "01",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText3x0",
+      "type": "text",
+      "config": {
+        "id": "stepText3x0",
+        "tag": "p",
+        "text": "Puntúa el mismo ejemplo con los tres criterios iniciales. Repite con un caso nuevo donde solo se probó el teléfono.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step3x0",
+      "type": "container",
+      "config": {
+        "id": "step3x0",
+        "tag": "div",
+        "components": [
+          "num3x0",
+          "stepText3x0"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "num3x1",
+      "type": "text",
+      "config": {
+        "id": "num3x1",
+        "tag": "p",
+        "text": "02",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText3x1",
+      "type": "text",
+      "config": {
+        "id": "stepText3x1",
+        "tag": "p",
+        "text": "Prueba una tarea distinta, como traducir «Taller de acuarela» al inglés. La regla sobre informes de pruebas debería dejar esa traducción en paz.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step3x1",
+      "type": "container",
+      "config": {
+        "id": "step3x1",
+        "tag": "div",
+        "components": [
+          "num3x1",
+          "stepText3x1"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "num3x2",
+      "type": "text",
+      "config": {
+        "id": "num3x2",
+        "tag": "p",
+        "text": "03",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em",
+          "paddingTop": "5px"
+        }
+      }
+    },
+    {
+      "id": "stepText3x2",
+      "type": "text",
+      "config": {
+        "id": "stepText3x2",
+        "tag": "p",
+        "text": "Si no mejora o interfiere en otras tareas, retira de la copia de práctica solo el texto que añadiste. Abre otra sesión y repite el ensayo. Conserva las demás instrucciones.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "step3x2",
+      "type": "container",
+      "config": {
+        "id": "step3x2",
+        "tag": "div",
+        "components": [
+          "num3x2",
+          "stepText3x2"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "2.1em 1fr",
+          "gap": "6px"
+        }
+      }
+    },
+    {
+      "id": "snippet3Caption",
+      "type": "text",
+      "config": {
+        "id": "snippet3Caption",
+        "tag": "p",
+        "text": "Ejemplo ficticio de registro de resultados",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#d4c3ff",
+          "fontSize": "0.9rem",
+          "lineHeight": "1.67",
+          "fontWeight": "650"
+        }
+      }
+    },
+    {
+      "id": "snippet3Text",
+      "type": "text",
+      "config": {
+        "id": "snippet3Text",
+        "tag": "p",
+        "text": "En la sesión inicial obtuvo 1 de 3. Con la regla obtuvo 3 de 3 y dejó intacta la traducción. Falta repetir el caso con otra entrada antes de adoptar la regla en el proyecto.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#fcf8ff",
+          "fontSize": "1rem",
+          "lineHeight": "1.64",
+          "whiteSpace": "pre-wrap",
+          "userSelect": "all",
+          "cursor": "text",
+          "fontFamily": "Consolas, \"Courier New\", monospace"
+        }
+      }
+    },
+    {
+      "id": "snippet3",
+      "type": "container",
+      "config": {
+        "id": "snippet3",
+        "tag": "div",
+        "components": [
+          "snippet3Caption",
+          "snippet3Text"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "12px",
+          "borderRadius": "12px",
+          "padding": "clamp(16px,3.2vw,30px)",
+          "background": "#272037",
+          "margin": "6px 0"
+        }
+      }
+    },
+    {
+      "id": "part3",
+      "type": "container",
+      "config": {
+        "id": "part3",
+        "tag": "section",
+        "components": [
+          "heading3",
+          "explain3",
+          "step3x0",
+          "step3x1",
+          "step3x2",
+          "snippet3"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "16px"
+        }
+      }
+    },
+    {
+      "id": "challenge",
+      "type": "text",
+      "config": {
+        "id": "challenge",
+        "tag": "h2",
+        "text": "Tu turno",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(1.85rem,3.2vw,2.55rem)",
+          "lineHeight": "1.13",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.03em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "practiceHint",
+      "type": "button",
+      "config": {
+        "id": "practiceHint",
+        "label": "Ver pista",
+        "type": "button",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "minHeight": "44px",
+          "padding": "9px 15px",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "0.96rem",
+          "lineHeight": "1.4",
+          "fontWeight": "650",
+          "textDecoration": "none",
+          "borderRadius": "9px",
+          "border": "1px solid #5633b4",
+          "color": "#5633b4",
+          "background": "#fffdf9",
+          "cursor": "pointer",
+          "textAlign": "left"
+        }
+      },
+      "eventInstructions": "setScopeValue:show,hint"
+    },
+    {
+      "id": "practiceAnswer",
+      "type": "button",
+      "config": {
+        "id": "practiceAnswer",
+        "label": "Ver respuesta",
+        "type": "button",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "minHeight": "48px",
+          "padding": "11px 20px",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "1rem",
+          "lineHeight": "1.4",
+          "fontWeight": "650",
+          "textDecoration": "none",
+          "borderRadius": "9px",
+          "border": "1px solid #5633b4",
+          "color": "#fff",
+          "background": "#5633b4",
+          "cursor": "pointer",
+          "textAlign": "left"
+        }
+      },
+      "eventInstructions": "setScopeValue:show,answer"
+    },
+    {
+      "id": "practiceClose",
+      "type": "button",
+      "config": {
+        "id": "practiceClose",
+        "label": "Ocultar",
+        "type": "button",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "justifyContent": "center",
+          "minHeight": "44px",
+          "padding": "9px 15px",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "0.96rem",
+          "lineHeight": "1.4",
+          "fontWeight": "650",
+          "textDecoration": "none",
+          "borderRadius": "9px",
+          "border": "1px solid #5633b4",
+          "color": "#5633b4",
+          "background": "#fffdf9",
+          "cursor": "pointer",
+          "textAlign": "left"
+        }
+      },
+      "eventInstructions": "setScopeValue:show,closed",
+      "condition": "all:scopeNeq,values.show,closed"
+    },
+    {
+      "id": "practiceBtns",
+      "type": "container",
+      "config": {
+        "id": "practiceBtns",
+        "tag": "div",
+        "components": [
+          "practiceHint",
+          "practiceAnswer",
+          "practiceClose"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "12px"
+        }
+      }
+    },
+    {
+      "id": "practiceQuestion",
+      "type": "text",
+      "config": {
+        "id": "practiceQuestion",
+        "tag": "p",
+        "text": "La prueba principal mejora, pero al traducir un título el agente añade un informe de validación. ¿Qué cambiarías antes de conservar la regla?",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.16rem",
+          "lineHeight": "1.5",
+          "fontWeight": "630"
+        }
+      }
+    },
+    {
+      "id": "practiceTip",
+      "type": "text",
+      "config": {
+        "id": "practiceTip",
+        "tag": "p",
+        "text": "Una buena regla describe las condiciones en las que se aplica.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      },
+      "condition": "all:scopeEq,values.show,hint"
+    },
+    {
+      "id": "practiceSolution",
+      "type": "text",
+      "config": {
+        "id": "practiceSolution",
+        "tag": "p",
+        "text": "Limita la regla a las entregas que incluyan pruebas de interfaz. Vuelve a evaluar el informe y la traducción en sesiones independientes. Si la interferencia continúa, retira la regla y prueba una skill que se active solo al revisar una interfaz.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67"
+        }
+      },
+      "condition": "all:scopeEq,values.show,answer"
+    },
+    {
+      "id": "practiceFeedback",
+      "type": "container",
+      "config": {
+        "id": "practiceFeedback",
+        "tag": "div",
+        "components": [
+          "practiceTip",
+          "practiceSolution"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere"
+        },
+        "ariaLive": "polite"
+      }
+    },
+    {
+      "id": "practiceContent",
+      "type": "container",
+      "config": {
+        "id": "practiceContent",
+        "tag": "div",
+        "components": [
+          "practiceQuestion",
+          "practiceBtns",
+          "practiceFeedback"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "16px"
+        }
+      }
+    },
+    {
+      "id": "practice",
+      "type": "interaction-scope",
+      "config": {
+        "id": "practice",
+        "scopeId": "practice",
+        "tag": "section",
+        "ariaLabel": "Comprueba tu respuesta",
+        "components": [
+          "practiceContent"
+        ],
+        "initialValues": {
+          "show": "closed"
+        }
+      }
+    },
+    {
+      "id": "exercise",
+      "type": "container",
+      "config": {
+        "id": "exercise",
+        "tag": "section",
+        "components": [
+          "challenge",
+          "practice"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "22px",
+          "padding": "clamp(18px,4vw,36px)",
+          "background": "#eee9ff",
+          "borderRadius": "14px"
+        }
+      }
+    },
+    {
+      "id": "sources",
+      "type": "text",
+      "config": {
+        "id": "sources",
+        "tag": "h2",
+        "text": "Material de consulta",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(1.85rem,3.2vw,2.55rem)",
+          "lineHeight": "1.13",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.03em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "material",
+      "type": "link",
+      "config": {
+        "id": "material",
+        "text": "Abrir el guion del tutor en Markdown  ↗",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/tutor.md",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "readable",
+      "type": "link",
+      "config": {
+        "id": "readable",
+        "text": "Versión en texto para tu IA  ↗",
+        "href": "https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/materiales/lecciones/mejora-tu-entorno.md",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "source0",
+      "type": "link",
+      "config": {
+        "id": "source0",
+        "text": "Codex · Cómo se eligen las instrucciones AGENTS.md  ↗",
+        "href": "https://developers.openai.com/codex/guides/agents-md/",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "borderTop": "1px solid #dad4e1",
+          "padding": "9px 0"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "source1",
+      "type": "link",
+      "config": {
+        "id": "source1",
+        "text": "Claude Code · Instrucciones de proyecto y memoria  ↗",
+        "href": "https://code.claude.com/docs/en/memory",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "borderTop": "1px solid #dad4e1",
+          "padding": "9px 0"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "source2",
+      "type": "link",
+      "config": {
+        "id": "source2",
+        "text": "Codex · Crear una skill  ↗",
+        "href": "https://developers.openai.com/codex/skills/",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "borderTop": "1px solid #dad4e1",
+          "padding": "9px 0"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "source3",
+      "type": "link",
+      "config": {
+        "id": "source3",
+        "text": "Claude Code · Crear una skill  ↗",
+        "href": "https://code.claude.com/docs/en/skills",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "borderTop": "1px solid #dad4e1",
+          "padding": "9px 0"
+        },
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    },
+    {
+      "id": "resources",
+      "type": "container",
+      "config": {
+        "id": "resources",
+        "tag": "section",
+        "components": [
+          "sources",
+          "material",
+          "readable",
+          "source0",
+          "source1",
+          "source2",
+          "source3"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "3px"
+        }
+      }
+    },
+    {
+      "id": "back",
+      "type": "link",
+      "config": {
+        "id": "back",
+        "text": "←  Lección 41",
+        "href": "/tutor-ia",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "next",
+      "type": "link",
+      "config": {
+        "id": "next",
+        "text": "Sigue con «Elige una mejora para tu agente»  →",
+        "href": "/diagnostico",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "48px",
+          "color": "#fff",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "justifyContent": "center",
+          "padding": "11px 20px",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "1rem",
+          "textDecoration": "none",
+          "borderRadius": "9px",
+          "border": "1px solid #5633b4",
+          "background": "#5633b4",
+          "cursor": "pointer",
+          "textAlign": "left",
+          "maxWidth": "min(100%, 35em)"
+        }
+      }
+    },
+    {
+      "id": "lessonNav",
+      "type": "container",
+      "config": {
+        "id": "lessonNav",
+        "tag": "nav",
+        "components": [
+          "back",
+          "next"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "12px",
+          "justifyContent": "space-between",
+          "borderTop": "1px solid #dad4e1",
+          "paddingTop": "25px"
+        }
+      }
+    },
+    {
+      "id": "checkTitle",
+      "type": "text",
+      "config": {
+        "id": "checkTitle",
+        "tag": "h3",
+        "text": "Antes de avanzar",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "1.2rem",
+          "lineHeight": "1.67",
+          "fontWeight": "700"
+        }
+      }
+    },
+    {
+      "id": "check0",
+      "type": "input",
+      "config": {
+        "id": "check0",
+        "controlType": "checkbox",
+        "fieldId": "check0",
+        "label": "",
+        "helperText": "Puedo explicar la decisión que tomé.",
+        "ariaLabel": "Puedo explicar la decisión que tomé.",
+        "value": false,
+        "classes": "checkBlock",
+        "fieldClasses": "checkField",
+        "inputClasses": "checkInput"
+      }
+    },
+    {
+      "id": "check1",
+      "type": "input",
+      "config": {
+        "id": "check1",
+        "controlType": "checkbox",
+        "fieldId": "check1",
+        "label": "",
+        "helperText": "Tengo un ejemplo para comprobarla.",
+        "ariaLabel": "Tengo un ejemplo para comprobarla.",
+        "value": false,
+        "classes": "checkBlock",
+        "fieldClasses": "checkField",
+        "inputClasses": "checkInput"
+      }
+    },
+    {
+      "id": "check2",
+      "type": "input",
+      "config": {
+        "id": "check2",
+        "controlType": "checkbox",
+        "fieldId": "check2",
+        "label": "",
+        "helperText": "Sé qué quedó pendiente.",
+        "ariaLabel": "Sé qué quedó pendiente.",
+        "value": false,
+        "classes": "checkBlock",
+        "fieldClasses": "checkField",
+        "inputClasses": "checkInput"
+      }
+    },
+    {
+      "id": "checked",
+      "type": "text",
+      "config": {
+        "id": "checked",
+        "tag": "p",
+        "text": "Listo. Intenta explicar el caso sin consultar la guía.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "1.08rem",
+          "lineHeight": "1.67",
+          "fontWeight": "650"
+        }
+      },
+      "condition": "all:scopeEq,values.check0,true;all:scopeEq,values.check1,true;all:scopeEq,values.check2,true"
+    },
+    {
+      "id": "reviewContent",
+      "type": "container",
+      "config": {
+        "id": "reviewContent",
+        "tag": "div",
+        "components": [
+          "checkTitle",
+          "check0",
+          "check1",
+          "check2",
+          "checked"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "4px"
+        }
+      }
+    },
+    {
+      "id": "review",
+      "type": "interaction-scope",
+      "config": {
+        "id": "review",
+        "scopeId": "review",
+        "tag": "section",
+        "ariaLabel": "Lista de comprobación de esta sesión",
+        "components": [
+          "reviewContent"
+        ],
+        "initialValues": {}
+      }
+    },
+    {
+      "id": "study",
+      "type": "container",
+      "config": {
+        "id": "study",
+        "tag": "div",
+        "components": [
+          "part0",
+          "part1",
+          "part2",
+          "part3",
+          "exercise",
+          "review",
+          "resources",
+          "lessonNav"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(840px, 89%)",
+          "margin": "0 auto",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "clamp(38px,5vw,60px)",
+          "padding": "clamp(36px,5vw,72px) 0"
+        }
+      }
+    },
+    {
+      "id": "studyMain",
+      "type": "container",
+      "config": {
+        "id": "studyMain",
+        "tag": "main",
+        "components": [
+          "intro",
+          "study"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "background": "#fffdf9",
+          "color": "#211c30"
+        },
+        "tabIndex": -1
+      }
+    },
+    {
+      "id": "footHome",
+      "type": "link",
+      "config": {
+        "id": "footHome",
+        "text": "✳  Agent Lab",
+        "href": "/",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "fontSize": "1.25rem",
+          "textDecoration": "none"
+        }
+      }
+    },
+    {
+      "id": "footIndex",
+      "type": "link",
+      "config": {
+        "id": "footIndex",
+        "text": "Índice",
+        "href": "/indice",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "footLibrary",
+      "type": "link",
+      "config": {
+        "id": "footLibrary",
+        "text": "Fuentes",
+        "href": "/biblioteca",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "footTutor",
+      "type": "link",
+      "config": {
+        "id": "footTutor",
+        "text": "Tutor IA",
+        "href": "/tutor-ia",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "footNav",
+      "type": "container",
+      "config": {
+        "id": "footNav",
+        "tag": "div",
+        "components": [
+          "footIndex",
+          "footLibrary",
+          "footTutor"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "22px"
+        }
+      }
+    },
+    {
+      "id": "date",
+      "type": "text",
+      "config": {
+        "id": "date",
+        "tag": "p",
+        "text": "28 de diciembre de 2026",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#d9d0eb",
+          "fontSize": "0.95rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "footContent",
+      "type": "container",
+      "config": {
+        "id": "footContent",
+        "tag": "div",
+        "components": [
+          "footHome",
+          "footNav",
+          "date"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(1160px, 90%)",
+          "margin": "0 auto",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "12px",
+          "padding": "32px 0",
+          "justifyContent": "space-between"
+        }
+      }
+    },
+    {
+      "id": "footer",
+      "type": "container",
+      "config": {
+        "id": "footer",
+        "tag": "footer",
+        "components": [
+          "footContent"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "background": "#211c30"
+        }
+      }
+    }
+  ]
+}

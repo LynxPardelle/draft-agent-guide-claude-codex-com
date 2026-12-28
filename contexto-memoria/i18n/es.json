@@ -1,7 +1,9 @@
 {
   "version": 1,
   "domain": "agent-guide-claude-codex.com",
-  "lang": "es",
   "pageId": "contexto-memoria",
-  "dictionary": {}
+  "lang": "es",
+  "dictionary": {
+    "ui.common.noResults": "No encontramos esa lección. Prueba otra palabra."
+  }
 }

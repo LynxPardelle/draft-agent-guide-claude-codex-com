@@ -4,18 +4,18 @@
   "pageId": "allPages",
   "variables": {
     "brand": {
-      "displayName": "Ruta Claude/Codex para agentes"
+      "displayName": "Agent Lab"
     },
     "ui": {
       "loadingCurtain": {
-        "enabled": true,
-        "title": "Ruta Claude/Codex",
-        "subtitle": "Herramienta web de estudio",
-        "background": "#f4f6f8",
-        "foreground": "#0f1720",
-        "accent": "#2d8a7a",
+        "enabled": false,
+        "title": "Agent Lab",
+        "subtitle": "Claude Code y Codex",
+        "exitDurationMs": 260,
         "minVisibleMs": 0,
-        "exitDurationMs": 260
+        "background": "#fff5e9",
+        "foreground": "#211c30",
+        "accent": "#5633b4"
       }
     }
   }

@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "handoffs-coordinacion",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Handoffs | Claude/Codex Agent Lab",
-    "description": "Un buen handoff permite continuar sin repetir investigación: tarea, scope, restricciones, archivos tocados, validación y riesgos pendientes.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/handoffs-coordinacion"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Cómo pasar una tarea a otro agente | Agent Lab",
+    "description": "Escribe un relevo que permita continuar en otra sesión sin repetir la investigación ni perder cambios de otra persona.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/handoffs-coordinacion",
+    "openGraph": {
+      "title": "Cómo pasar una tarea a otro agente | Agent Lab",
+      "description": "Escribe un relevo que permita continuar en otra sesión sin repetir la investigación ni perder cambios de otra persona.",
+      "url": "https://agent-guide-claude-codex.com/handoffs-coordinacion",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Cómo pasar una tarea a otro agente | Agent Lab",
+      "description": "Escribe un relevo que permita continuar en otra sesión sin repetir la investigación ni perder cambios de otra persona.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Cómo pasar una tarea a otro agente",
+        "description": "Escribe un relevo que permita continuar en otra sesión sin repetir la investigación ni perder cambios de otra persona.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

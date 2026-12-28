@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "skills-codex",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Crea y prueba tu primera skill en Codex | Agent Lab",
+    "description": "Convierte una revisión de enlaces en una rutina que tu agente pueda repetir. Comprueba que encuentra un fallo conocido y que sabe cuándo dejar la rutina de lado.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/skills-codex",
+    "openGraph": {
+      "title": "Crea y prueba tu primera skill en Codex | Agent Lab",
+      "description": "Convierte una revisión de enlaces en una rutina que tu agente pueda repetir. Comprueba que encuentra un fallo conocido y que sabe cuándo dejar la rutina de lado.",
+      "url": "https://agent-guide-claude-codex.com/skills-codex",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Crea y prueba tu primera skill en Codex | Agent Lab",
+      "description": "Convierte una revisión de enlaces en una rutina que tu agente pueda repetir. Comprueba que encuentra un fallo conocido y que sabe cuándo dejar la rutina de lado.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Crea y prueba tu primera skill en Codex",
+        "description": "Convierte una revisión de enlaces en una rutina que tu agente pueda repetir. Comprueba que encuentra un fallo conocido y que sabe cuándo dejar la rutina de lado.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

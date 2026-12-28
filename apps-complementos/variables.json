@@ -18,22 +18,6 @@
           "panelDialogClasses": "ank-position-relative",
           "panelMotionClasses": "modal-anim-scaleIn",
           "closeButtonClasses": "modal-close ank-bg-bgColor ank-border-1px__solid__borderColor ank-color-titleColor ank-fontSize-1_2rem ank-cursor-pointer ank-position-absolute ank-top-8px ank-right-8px ank-width-36px ank-height-36px ank-borderRadius-999px ank-display-flex ank-alignItems-center ank-justifyContent-center"
-        },
-        "topicVisual-image": {
-          "size": "lg",
-          "variant": "dialog",
-          "closeOnBackdrop": true,
-          "showCloseButton": true,
-          "showAccentBar": false,
-          "ariaLabel": "Imagen ampliada: Infografía para Apps Codex"
-        },
-        "topicMascot-image": {
-          "size": "lg",
-          "variant": "dialog",
-          "closeOnBackdrop": true,
-          "showCloseButton": true,
-          "showAccentBar": false,
-          "ariaLabel": "Imagen ampliada: Lynx Pardelle explicando Apps Codex"
         }
       }
     }

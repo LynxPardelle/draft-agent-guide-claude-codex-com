@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "workflows-repo",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Repo workflow | Claude/Codex Agent Lab",
-    "description": "Patrón para usar Codex en repos: leer instrucciones, entender arquitectura del proyecto, hacer edits acotados, validar y dejar memoria útil.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/workflows-repo"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Tu primera revisión de un repositorio | Agent Lab",
+    "description": "Aprende a ubicar el proyecto correcto, reconocer trabajo previo y revisar una propuesta de cambio sin alterar archivos ajenos.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/workflows-repo",
+    "openGraph": {
+      "title": "Tu primera revisión de un repositorio | Agent Lab",
+      "description": "Aprende a ubicar el proyecto correcto, reconocer trabajo previo y revisar una propuesta de cambio sin alterar archivos ajenos.",
+      "url": "https://agent-guide-claude-codex.com/workflows-repo",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Tu primera revisión de un repositorio | Agent Lab",
+      "description": "Aprende a ubicar el proyecto correcto, reconocer trabajo previo y revisar una propuesta de cambio sin alterar archivos ajenos.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Tu primera revisión de un repositorio",
+        "description": "Aprende a ubicar el proyecto correcto, reconocer trabajo previo y revisar una propuesta de cambio sin alterar archivos ajenos.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

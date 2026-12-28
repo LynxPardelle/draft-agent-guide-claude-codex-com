@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "mcp-avanzado",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "MCP avanzado | Claude/Codex Agent Lab",
-    "description": "MCP organiza capacidades alrededor de recursos, herramientas y prompts. El valor práctico es hacer explícito qué contexto entra, qué acción sale y qué permisos existen.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/mcp-avanzado"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Verifica un servidor MCP y sus tareas largas | Agent Lab",
+    "description": "Aprende a detectar incompatibilidades de versión y a seguir una tarea que sigue en marcha después de la primera respuesta.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/mcp-avanzado",
+    "openGraph": {
+      "title": "Verifica un servidor MCP y sus tareas largas | Agent Lab",
+      "description": "Aprende a detectar incompatibilidades de versión y a seguir una tarea que sigue en marcha después de la primera respuesta.",
+      "url": "https://agent-guide-claude-codex.com/mcp-avanzado",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Verifica un servidor MCP y sus tareas largas | Agent Lab",
+      "description": "Aprende a detectar incompatibilidades de versión y a seguir una tarea que sigue en marcha después de la primera respuesta.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Verifica un servidor MCP y sus tareas largas",
+        "description": "Aprende a detectar incompatibilidades de versión y a seguir una tarea que sigue en marcha después de la primera respuesta.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "tutor-ia",
+  "combos": {
+    "checkBlock": [
+      "ank-display-block ank-width-100per"
+    ],
+    "checkField": [
+      "ank-display-flex ank-alignItems-center ank-gap-12px ank-color-titleColor ank-minHeight-44px ank-cursor-pointer"
+    ],
+    "checkInput": [
+      "ank-width-18px ank-height-18px ank-flexShrink-0"
+    ]
+  }
+}

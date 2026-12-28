@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "tool-schemas",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Schemas | Claude/Codex Agent Lab",
-    "description": "Cómo diseñar herramientas para agentes: entradas explícitas, permisos acotados, errores esperados, observabilidad y confirmación humana en acciones sensibles.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/tool-schemas"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Define qué datos admite una herramienta | Agent Lab",
+    "description": "Diseña la entrada de una consulta de cupo y ponla a prueba con solicitudes incompletas, valores inesperados y campos de más.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/tool-schemas",
+    "openGraph": {
+      "title": "Define qué datos admite una herramienta | Agent Lab",
+      "description": "Diseña la entrada de una consulta de cupo y ponla a prueba con solicitudes incompletas, valores inesperados y campos de más.",
+      "url": "https://agent-guide-claude-codex.com/tool-schemas",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Define qué datos admite una herramienta | Agent Lab",
+      "description": "Diseña la entrada de una consulta de cupo y ponla a prueba con solicitudes incompletas, valores inesperados y campos de más.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Define qué datos admite una herramienta",
+        "description": "Diseña la entrada de una consulta de cupo y ponla a prueba con solicitudes incompletas, valores inesperados y campos de más.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

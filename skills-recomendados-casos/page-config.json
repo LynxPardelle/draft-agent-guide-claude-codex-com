@@ -3,37 +3,54 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "skills-recomendados-casos",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
-  "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
-  ],
+  "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Skills recomendados | Claude/Codex Agent Lab",
-    "description": "Lista operativa de skills útiles en este entorno: qué hacen, cuándo usarlos y qué evidencia deben producir para no convertirlos en ritual.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/skills-recomendados-casos"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Qué skill elegir para cada trabajo | Agent Lab",
+    "description": "Estas son tareas de nuestro flujo habitual. Los nombres describen ejemplos que puedes crear. Comprueba cuáles tienes disponibles antes de pedir una por su nombre.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/skills-recomendados-casos",
+    "openGraph": {
+      "title": "Qué skill elegir para cada trabajo | Agent Lab",
+      "description": "Estas son tareas de nuestro flujo habitual. Los nombres describen ejemplos que puedes crear. Comprueba cuáles tienes disponibles antes de pedir una por su nombre.",
+      "url": "https://agent-guide-claude-codex.com/skills-recomendados-casos",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Qué skill elegir para cada trabajo | Agent Lab",
+      "description": "Estas son tareas de nuestro flujo habitual. Los nombres describen ejemplos que puedes crear. Comprueba cuáles tienes disponibles antes de pedir una por su nombre.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Qué skill elegir para cada trabajo",
+        "description": "Estas son tareas de nuestro flujo habitual. Los nombres describen ejemplos que puedes crear. Comprueba cuáles tienes disponibles antes de pedir una por su nombre.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

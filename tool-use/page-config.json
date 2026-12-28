@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "tool-use",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Tool Use | Claude/Codex Agent Lab",
-    "description": "Una tool convierte intención en acción. Por eso debe tener contrato estrecho, permisos mínimos, entrada validada, salida auditable, errores explícitos y aprobación humana cuando hay riesgo.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/tool-use"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Pide una acción y comprueba el resultado | Agent Lab",
+    "description": "Averigua si queda lugar en un taller sin reservar una plaza por accidente. Reconoce qué hizo el agente y qué falta comprobar.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/tool-use",
+    "openGraph": {
+      "title": "Pide una acción y comprueba el resultado | Agent Lab",
+      "description": "Averigua si queda lugar en un taller sin reservar una plaza por accidente. Reconoce qué hizo el agente y qué falta comprobar.",
+      "url": "https://agent-guide-claude-codex.com/tool-use",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Pide una acción y comprueba el resultado | Agent Lab",
+      "description": "Averigua si queda lugar en un taller sin reservar una plaza por accidente. Reconoce qué hizo el agente y qué falta comprobar.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Pide una acción y comprueba el resultado",
+        "description": "Averigua si queda lugar en un taller sin reservar una plaza por accidente. Reconoce qué hizo el agente y qué falta comprobar.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

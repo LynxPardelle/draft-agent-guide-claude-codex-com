@@ -3,37 +3,54 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "flashcards",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
-  "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
-  ],
+  "modalRootIds": [],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Flashcards | Claude/Codex Agent Lab",
-    "description": "Usa estas tarjetas como repaso activo. La meta no es memorizar términos: es poder decidir herramienta, riesgo, criterio, evidencia y siguiente acción sin releer toda la guía.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/flashcards"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Tarjetas de repaso | Agent Lab",
+    "description": "Elige un tema, responde en voz alta y comprueba tu razonamiento. Cambia de tarjeta cuando puedas justificar tu respuesta con un ejemplo.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/flashcards",
+    "openGraph": {
+      "title": "Tarjetas de repaso | Agent Lab",
+      "description": "Elige un tema, responde en voz alta y comprueba tu razonamiento. Cambia de tarjeta cuando puedas justificar tu respuesta con un ejemplo.",
+      "url": "https://agent-guide-claude-codex.com/flashcards",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Tarjetas de repaso | Agent Lab",
+      "description": "Elige un tema, responde en voz alta y comprueba tu razonamiento. Cambia de tarjeta cuando puedas justificar tu respuesta con un ejemplo.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Tarjetas de repaso",
+        "description": "Elige un tema, responde en voz alta y comprueba tu razonamiento. Cambia de tarjeta cuando puedas justificar tu respuesta con un ejemplo.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "playbooks",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Playbooks | Claude/Codex Agent Lab",
-    "description": "Colección de secuencias repetibles para pasar de idea a ejecución: investigación, implementación, QA, publicación y documentación.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/playbooks"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Recetas para el trabajo que se repite | Agent Lab",
+    "description": "Convierte una buena sesión en un procedimiento que funcione también mañana. Empieza con una investigación, una corrección o una entrega.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/playbooks",
+    "openGraph": {
+      "title": "Recetas para el trabajo que se repite | Agent Lab",
+      "description": "Convierte una buena sesión en un procedimiento que funcione también mañana. Empieza con una investigación, una corrección o una entrega.",
+      "url": "https://agent-guide-claude-codex.com/playbooks",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Recetas para el trabajo que se repite | Agent Lab",
+      "description": "Convierte una buena sesión en un procedimiento que funcione también mañana. Empieza con una investigación, una corrección o una entrega.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Recetas para el trabajo que se repite",
+        "description": "Convierte una buena sesión en un procedimiento que funcione también mañana. Empieza con una investigación, una corrección o una entrega.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

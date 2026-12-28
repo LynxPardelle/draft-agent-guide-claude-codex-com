@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "fluidez-4d",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "4D Fluency | Claude/Codex Agent Lab",
-    "description": "Traducción práctica del marco de fluidez: delegación, descripción, discernimiento y diligencia como rutina para pedir trabajo a Claude, Claude Code o Codex.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/fluidez-4d"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Las cuatro decisiones de la fluidez en IA | Agent Lab",
+    "description": "Practica el marco de las 4D con una invitación a un curso. Decide qué delegar, cómo explicarlo, qué revisar y quién responde por el resultado.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/fluidez-4d",
+    "openGraph": {
+      "title": "Las cuatro decisiones de la fluidez en IA | Agent Lab",
+      "description": "Practica el marco de las 4D con una invitación a un curso. Decide qué delegar, cómo explicarlo, qué revisar y quién responde por el resultado.",
+      "url": "https://agent-guide-claude-codex.com/fluidez-4d",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Las cuatro decisiones de la fluidez en IA | Agent Lab",
+      "description": "Practica el marco de las 4D con una invitación a un curso. Decide qué delegar, cómo explicarlo, qué revisar y quién responde por el resultado.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Las cuatro decisiones de la fluidez en IA",
+        "description": "Practica el marco de las 4D con una invitación a un curso. Decide qué delegar, cómo explicarlo, qué revisar y quién responde por el resultado.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

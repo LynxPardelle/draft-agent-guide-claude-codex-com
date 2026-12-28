@@ -3,37 +3,56 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "contexto-memoria",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
-    "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Contexto | Claude/Codex Agent Lab",
-    "description": "Guía para decidir qué contexto darle al agente, qué debe vivir como instrucción del proyecto, qué merece memoria persistente y qué debe quedar como evidencia temporal.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/contexto-memoria"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Qué recuerda el agente y qué debes escribir | Agent Lab",
+    "description": "Una conversación guarda el intento actual. Una instrucción del proyecto indica cómo trabajar en el futuro. Decide qué pertenece a cada lugar.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/contexto-memoria",
+    "openGraph": {
+      "title": "Qué recuerda el agente y qué debes escribir | Agent Lab",
+      "description": "Una conversación guarda el intento actual. Una instrucción del proyecto indica cómo trabajar en el futuro. Decide qué pertenece a cada lugar.",
+      "url": "https://agent-guide-claude-codex.com/contexto-memoria",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Qué recuerda el agente y qué debes escribir | Agent Lab",
+      "description": "Una conversación guarda el intento actual. Una instrucción del proyecto indica cómo trabajar en el futuro. Decide qué pertenece a cada lugar.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Qué recuerda el agente y qué debes escribir",
+        "description": "Una conversación guarda el intento actual. Una instrucción del proyecto indica cómo trabajar en el futuro. Decide qué pertenece a cada lugar.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

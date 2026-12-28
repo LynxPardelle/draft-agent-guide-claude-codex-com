@@ -14,144 +14,229 @@
       "label": "Índice"
     },
     {
+      "path": "/primera-practica",
+      "pageId": "primera-practica",
+      "label": "Tu primera práctica, sin instalar nada"
+    },
+    {
       "path": "/fundamentos",
       "pageId": "fundamentos",
-      "label": "Fundamentos"
-    },
-    {
-      "path": "/prompting",
-      "pageId": "prompting",
-      "label": "Prompting"
-    },
-    {
-      "path": "/evaluaciones",
-      "pageId": "evaluaciones",
-      "label": "Evaluaciones"
-    },
-    {
-      "path": "/tool-use",
-      "pageId": "tool-use",
-      "label": "Tool Use"
-    },
-    {
-      "path": "/rag",
-      "pageId": "rag",
-      "label": "RAG"
-    },
-    {
-      "path": "/mcp",
-      "pageId": "mcp",
-      "label": "MCP"
-    },
-    {
-      "path": "/workflows-agentes",
-      "pageId": "workflows-agentes",
-      "label": "Workflows"
+      "label": "Tu primer encargo a un agente"
     },
     {
       "path": "/claude-code-codex",
       "pageId": "claude-code-codex",
-      "label": "Claude Code / Codex"
+      "label": "Claude Code y Codex en el mismo proyecto"
     },
     {
-      "path": "/laboratorios",
-      "pageId": "laboratorios",
-      "label": "Laboratorios"
+      "path": "/inicio-claude-code",
+      "pageId": "inicio-claude-code",
+      "label": "Tu primera sesión con Claude Code"
     },
     {
-      "path": "/flashcards",
-      "pageId": "flashcards",
-      "label": "Flashcards"
+      "path": "/inicio-codex",
+      "pageId": "inicio-codex",
+      "label": "Tu primera tarea con Codex"
     },
     {
-      "path": "/biblioteca",
-      "pageId": "biblioteca",
-      "label": "Biblioteca"
+      "path": "/prompting",
+      "pageId": "prompting",
+      "label": "Cómo pedir una respuesta comprobable"
     },
     {
       "path": "/fluidez-4d",
       "pageId": "fluidez-4d",
-      "label": "4D Fluency"
-    },
-    {
-      "path": "/contexto-memoria",
-      "pageId": "contexto-memoria",
-      "label": "Contexto"
-    },
-    {
-      "path": "/tool-schemas",
-      "pageId": "tool-schemas",
-      "label": "Schemas"
-    },
-    {
-      "path": "/rag-contextual",
-      "pageId": "rag-contextual",
-      "label": "RAG avanzado"
-    },
-    {
-      "path": "/mcp-avanzado",
-      "pageId": "mcp-avanzado",
-      "label": "MCP avanzado"
-    },
-    {
-      "path": "/subagentes",
-      "pageId": "subagentes",
-      "label": "Subagentes"
-    },
-    {
-      "path": "/skills-recomendados",
-      "pageId": "skills-recomendados",
-      "label": "Skills"
-    },
-    {
-      "path": "/skills-recomendados-casos",
-      "pageId": "skills-recomendados-casos",
-      "label": "Skills recomendados"
-    },
-    {
-      "path": "/apps-complementos",
-      "pageId": "apps-complementos",
-      "label": "Apps Codex"
-    },
-    {
-      "path": "/browser-computer-use",
-      "pageId": "browser-computer-use",
-      "label": "Browser QA"
-    },
-    {
-      "path": "/handoffs-coordinacion",
-      "pageId": "handoffs-coordinacion",
-      "label": "Handoffs"
-    },
-    {
-      "path": "/qa-dogfood",
-      "pageId": "qa-dogfood",
-      "label": "QA"
-    },
-    {
-      "path": "/seguridad-publicacion",
-      "pageId": "seguridad-publicacion",
-      "label": "Seguridad"
-    },
-    {
-      "path": "/playbooks",
-      "pageId": "playbooks",
-      "label": "Playbooks"
-    },
-    {
-      "path": "/evaluaciones-agenticas",
-      "pageId": "evaluaciones-agenticas",
-      "label": "Evals agenticas"
-    },
-    {
-      "path": "/workflows-repo",
-      "pageId": "workflows-repo",
-      "label": "Repo workflow"
+      "label": "Las cuatro decisiones de la fluidez en IA"
     },
     {
       "path": "/decision-router",
       "pageId": "decision-router",
-      "label": "Router"
+      "label": "Qué herramienta necesitas para cada tarea"
+    },
+    {
+      "path": "/skills-recomendados",
+      "pageId": "skills-recomendados",
+      "label": "Skills, paso a paso"
+    },
+    {
+      "path": "/skills-claude",
+      "pageId": "skills-claude",
+      "label": "Crea una skill para revisar enlaces"
+    },
+    {
+      "path": "/skills-codex",
+      "pageId": "skills-codex",
+      "label": "Crea y prueba tu primera skill en Codex"
+    },
+    {
+      "path": "/taller-skills",
+      "pageId": "taller-skills",
+      "label": "Cómo saber si una skill mejora el resultado"
+    },
+    {
+      "path": "/skills-recomendados-casos",
+      "pageId": "skills-recomendados-casos",
+      "label": "Qué skill elegir para cada trabajo"
+    },
+    {
+      "path": "/contexto-memoria",
+      "pageId": "contexto-memoria",
+      "label": "Qué recuerda el agente y qué debes escribir"
+    },
+    {
+      "path": "/hooks-claude",
+      "pageId": "hooks-claude",
+      "label": "Tu primer hook en Claude Code"
+    },
+    {
+      "path": "/metodo-equipo",
+      "pageId": "metodo-equipo",
+      "label": "Así trabajamos con agentes"
+    },
+    {
+      "path": "/caso-web",
+      "pageId": "caso-web",
+      "label": "Un botón que se corta en móvil"
+    },
+    {
+      "path": "/caso-editorial",
+      "pageId": "caso-editorial",
+      "label": "De una ficha a un artículo verificable"
+    },
+    {
+      "path": "/workflows-repo",
+      "pageId": "workflows-repo",
+      "label": "Tu primera revisión de un repositorio"
+    },
+    {
+      "path": "/qa-dogfood",
+      "pageId": "qa-dogfood",
+      "label": "Prueba la página como la usaría un alumno"
+    },
+    {
+      "path": "/seguridad-publicacion",
+      "pageId": "seguridad-publicacion",
+      "label": "Qué revisar antes de compartir un borrador"
+    },
+    {
+      "path": "/playbooks",
+      "pageId": "playbooks",
+      "label": "Recetas para el trabajo que se repite"
+    },
+    {
+      "path": "/apps-complementos",
+      "pageId": "apps-complementos",
+      "label": "Elige entre una skill, una app y un complemento"
+    },
+    {
+      "path": "/tool-use",
+      "pageId": "tool-use",
+      "label": "Pide una acción y comprueba el resultado"
+    },
+    {
+      "path": "/tool-schemas",
+      "pageId": "tool-schemas",
+      "label": "Define qué datos admite una herramienta"
+    },
+    {
+      "path": "/mcp",
+      "pageId": "mcp",
+      "label": "Conecta herramientas con MCP"
+    },
+    {
+      "path": "/mcp-avanzado",
+      "pageId": "mcp-avanzado",
+      "label": "Verifica un servidor MCP y sus tareas largas"
+    },
+    {
+      "path": "/rag",
+      "pageId": "rag",
+      "label": "Responde con documentos y citas verificables"
+    },
+    {
+      "path": "/rag-contextual",
+      "pageId": "rag-contextual",
+      "label": "Recupera el fragmento correcto entre versiones"
+    },
+    {
+      "path": "/browser-computer-use",
+      "pageId": "browser-computer-use",
+      "label": "Comprueba una interfaz en el navegador"
+    },
+    {
+      "path": "/workflows-agentes",
+      "pageId": "workflows-agentes",
+      "label": "Cuándo seguir una lista y cuándo explorar"
+    },
+    {
+      "path": "/subagentes",
+      "pageId": "subagentes",
+      "label": "Delega sin perder el hilo del proyecto"
+    },
+    {
+      "path": "/codex-paralelo",
+      "pageId": "codex-paralelo",
+      "label": "Reparte una revisión entre dos agentes"
+    },
+    {
+      "path": "/handoffs-coordinacion",
+      "pageId": "handoffs-coordinacion",
+      "label": "Cómo pasar una tarea a otro agente"
+    },
+    {
+      "path": "/claude-remoto",
+      "pageId": "claude-remoto",
+      "label": "Claude Code desde el teléfono o la nube"
+    },
+    {
+      "path": "/codex-automatizaciones",
+      "pageId": "codex-automatizaciones",
+      "label": "Programa una revisión sin publicar cambios"
+    },
+    {
+      "path": "/laboratorios",
+      "pageId": "laboratorios",
+      "label": "Tres laboratorios para practicar con tu IA"
+    },
+    {
+      "path": "/evaluaciones",
+      "pageId": "evaluaciones",
+      "label": "Cómo saber si tu agente mejoró"
+    },
+    {
+      "path": "/evaluaciones-agenticas",
+      "pageId": "evaluaciones-agenticas",
+      "label": "Mide si tu agente mejoró de verdad"
+    },
+    {
+      "path": "/flashcards",
+      "pageId": "flashcards",
+      "label": "Tarjetas de repaso"
+    },
+    {
+      "path": "/tutor-ia",
+      "pageId": "tutor-ia",
+      "label": "Convierte la guía en tu tutor de IA"
+    },
+    {
+      "path": "/mejora-tu-entorno",
+      "pageId": "mejora-tu-entorno",
+      "label": "Mejora tu agente con una prueba antes y después"
+    },
+    {
+      "path": "/diagnostico",
+      "pageId": "diagnostico",
+      "label": "Elige una mejora para tu agente"
+    },
+    {
+      "path": "/novedades",
+      "pageId": "novedades",
+      "label": "Qué cambió en Claude Code y Codex"
+    },
+    {
+      "path": "/biblioteca",
+      "pageId": "biblioteca",
+      "label": "Biblioteca de fuentes oficiales"
     }
   ],
   "sitemap": {
@@ -162,12 +247,12 @@
       "defaultMode": "light",
       "palettes": {
         "light": {
-          "bgColor": "#f4f6f8",
-          "textColor": "#22303c",
-          "titleColor": "#0f1720",
-          "linkColor": "#245f8f",
-          "accentColor": "#2d8a7a",
-          "secondaryBgColor": "#ffffff",
+          "bgColor": "#fffdf9",
+          "textColor": "#514d60",
+          "titleColor": "#211c30",
+          "linkColor": "#5633b4",
+          "accentColor": "#5633b4",
+          "secondaryBgColor": "#eee9ff",
           "secondaryTextColor": "#374151",
           "secondaryTitleColor": "#111827",
           "secondaryLinkColor": "#7c3f58",
@@ -205,31 +290,31 @@
     },
     "appIdentity": {
       "identifier": "agentlearningclaudecodex",
-      "name": "Claude/Codex Agent Lab",
-      "version": "1.0.0",
-      "description": "Sitio de estudio multipagina para aprender trabajo practico con agentes, herramientas, RAG, MCP, evaluaciones, Claude Code y Codex."
+      "name": "Claude Code y Codex · Agent Lab",
+      "version": "2.0.0",
+      "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos."
     },
     "seo": {
-      "siteName": "Claude/Codex Agent Lab",
-      "title": "Claude/Codex Agent Lab",
-      "description": "Sitio practico multipagina de estudio en espanol para aprender agentes, workflows, tool use, RAG, MCP, evaluaciones, Claude Code y Codex.",
+      "siteName": "Agent Lab",
+      "title": "Claude Code y Codex | Agent Lab",
+      "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos.",
       "canonicalOrigin": "https://agent-guide-claude-codex.com",
       "openGraph": {
         "type": "website",
-        "site_name": "Ruta Claude/Codex para agentes"
+        "site_name": "Agent Lab"
       },
       "twitter": {
         "card": "summary"
       },
       "keywords": [
-        "Claude",
+        "Claude Code",
         "Codex",
+        "skills",
         "agentes de IA",
         "MCP",
-        "RAG",
-        "tool use",
-        "prompt evaluation",
-        "Claude Code"
+        "AGENTS.md",
+        "CLAUDE.md",
+        "SKILL.md"
       ],
       "robots": "noindex,nofollow"
     },
@@ -245,18 +330,18 @@
   },
   "defaults": {
     "brand": {
-      "displayName": "Ruta Claude/Codex para agentes"
+      "displayName": "Agent Lab"
     },
     "ui": {
       "loadingCurtain": {
-        "enabled": true,
-        "title": "Ruta Claude/Codex",
-        "subtitle": "Cargando herramienta de estudio",
+        "enabled": false,
+        "title": "Agent Lab",
+        "subtitle": "Claude Code y Codex",
         "exitDurationMs": 260,
         "minVisibleMs": 0,
-        "background": "#f4f6f8",
-        "foreground": "#0f1720",
-        "accent": "#2d8a7a"
+        "background": "#fff5e9",
+        "foreground": "#211c30",
+        "accent": "#5633b4"
       }
     }
   },
@@ -281,7 +366,7 @@
       }
     },
     "analytics": {
-      "enabled": false,
+      "enabled": true,
       "consentUI": "none",
       "track": []
     }

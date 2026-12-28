@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "tutor-ia",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Convierte la guía en tu tutor de IA | Agent Lab",
+    "description": "Comparte una lección con tu agente, resuelve un ejercicio a tu ritmo y llévate una recomendación que puedas comprobar en una sesión nueva.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/tutor-ia",
+    "openGraph": {
+      "title": "Convierte la guía en tu tutor de IA | Agent Lab",
+      "description": "Comparte una lección con tu agente, resuelve un ejercicio a tu ritmo y llévate una recomendación que puedas comprobar en una sesión nueva.",
+      "url": "https://agent-guide-claude-codex.com/tutor-ia",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "Convierte la guía en tu tutor de IA | Agent Lab",
+      "description": "Comparte una lección con tu agente, resuelve un ejercicio a tu ritmo y llévate una recomendación que puedas comprobar en una sesión nueva.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Convierte la guía en tu tutor de IA",
+        "description": "Comparte una lección con tu agente, resuelve un ejercicio a tu ritmo y llévate una recomendación que puedas comprobar en una sesión nueva.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}
