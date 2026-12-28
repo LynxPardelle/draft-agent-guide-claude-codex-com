@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "primera-practica",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Tu primera práctica, sin instalar nada | Agent Lab",
+    "description": "En cinco minutos puedes descubrir si tu asistente distingue un dato de una suposición. Usa cualquier chat o resuelve el caso en papel.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/primera-practica",
+    "openGraph": {
+      "title": "Tu primera práctica, sin instalar nada | Agent Lab",
+      "description": "En cinco minutos puedes descubrir si tu asistente distingue un dato de una suposición. Usa cualquier chat o resuelve el caso en papel.",
+      "url": "https://agent-guide-claude-codex.com/primera-practica",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Tu primera práctica, sin instalar nada | Agent Lab",
+      "description": "En cinco minutos puedes descubrir si tu asistente distingue un dato de una suposición. Usa cualquier chat o resuelve el caso en papel.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Tu primera práctica, sin instalar nada",
+        "description": "En cinco minutos puedes descubrir si tu asistente distingue un dato de una suposición. Usa cualquier chat o resuelve el caso en papel.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

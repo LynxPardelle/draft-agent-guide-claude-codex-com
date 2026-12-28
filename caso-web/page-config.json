@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "caso-web",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Un botón que se corta en móvil | Agent Lab",
+    "description": "Reproduce un fallo pequeño, pídele una corrección a tu agente y comprueba que la solución conserve el texto y el destino del botón.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/caso-web",
+    "openGraph": {
+      "title": "Un botón que se corta en móvil | Agent Lab",
+      "description": "Reproduce un fallo pequeño, pídele una corrección a tu agente y comprueba que la solución conserve el texto y el destino del botón.",
+      "url": "https://agent-guide-claude-codex.com/caso-web",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Un botón que se corta en móvil | Agent Lab",
+      "description": "Reproduce un fallo pequeño, pídele una corrección a tu agente y comprueba que la solución conserve el texto y el destino del botón.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Un botón que se corta en móvil",
+        "description": "Reproduce un fallo pequeño, pídele una corrección a tu agente y comprueba que la solución conserve el texto y el destino del botón.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

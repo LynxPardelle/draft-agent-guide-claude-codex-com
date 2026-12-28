@@ -3,37 +3,55 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "prompting",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Prompting | Claude/Codex Agent Lab",
-    "description": "Prompting útil no es escribir más: es estructurar prioridad, datos, restricciones y evaluación para que el modelo no confunda intención con libertad total.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/prompting"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Cómo pedir una respuesta comprobable | Agent Lab",
+    "description": "Escribe un prompt, el mensaje que recibe la IA, y comprueba si sigue funcionando cuando cambian los datos.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/prompting",
+    "openGraph": {
+      "title": "Cómo pedir una respuesta comprobable | Agent Lab",
+      "description": "Escribe un prompt, el mensaje que recibe la IA, y comprueba si sigue funcionando cuando cambian los datos.",
+      "url": "https://agent-guide-claude-codex.com/prompting",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Cómo pedir una respuesta comprobable | Agent Lab",
+      "description": "Escribe un prompt, el mensaje que recibe la IA, y comprueba si sigue funcionando cuando cambian los datos.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Cómo pedir una respuesta comprobable",
+        "description": "Escribe un prompt, el mensaje que recibe la IA, y comprueba si sigue funcionando cuando cambian los datos.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "taller-skills",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Cómo saber si una skill mejora el resultado | Agent Lab",
+    "description": "Prueba la misma tarea con y sin la habilidad. Separa dos preguntas distintas. ¿La seleccionó el agente? ¿Resolvió el problema?",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/taller-skills",
+    "openGraph": {
+      "title": "Cómo saber si una skill mejora el resultado | Agent Lab",
+      "description": "Prueba la misma tarea con y sin la habilidad. Separa dos preguntas distintas. ¿La seleccionó el agente? ¿Resolvió el problema?",
+      "url": "https://agent-guide-claude-codex.com/taller-skills",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Cómo saber si una skill mejora el resultado | Agent Lab",
+      "description": "Prueba la misma tarea con y sin la habilidad. Separa dos preguntas distintas. ¿La seleccionó el agente? ¿Resolvió el problema?",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Cómo saber si una skill mejora el resultado",
+        "description": "Prueba la misma tarea con y sin la habilidad. Separa dos preguntas distintas. ¿La seleccionó el agente? ¿Resolvió el problema?",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

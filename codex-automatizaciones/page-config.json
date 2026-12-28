@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "codex-automatizaciones",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Programa una revisión sin publicar cambios | Agent Lab",
+    "description": "Prepara una revisión semanal de enlaces. Define qué archivo revisar, dónde se ejecutará y cómo detectar si una tarea dejó de funcionar.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/codex-automatizaciones",
+    "openGraph": {
+      "title": "Programa una revisión sin publicar cambios | Agent Lab",
+      "description": "Prepara una revisión semanal de enlaces. Define qué archivo revisar, dónde se ejecutará y cómo detectar si una tarea dejó de funcionar.",
+      "url": "https://agent-guide-claude-codex.com/codex-automatizaciones",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Programa una revisión sin publicar cambios | Agent Lab",
+      "description": "Prepara una revisión semanal de enlaces. Define qué archivo revisar, dónde se ejecutará y cómo detectar si una tarea dejó de funcionar.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Programa una revisión sin publicar cambios",
+        "description": "Prepara una revisión semanal de enlaces. Define qué archivo revisar, dónde se ejecutará y cómo detectar si una tarea dejó de funcionar.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

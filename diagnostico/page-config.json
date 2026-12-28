@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "diagnostico",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Elige una mejora para tu agente | Agent Lab",
+    "description": "Identifica el error que más se repite y llévate una petición para tu asistente. Esta práctica se resuelve aquí mismo y no necesita acceder a tu equipo.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/diagnostico",
+    "openGraph": {
+      "title": "Elige una mejora para tu agente | Agent Lab",
+      "description": "Identifica el error que más se repite y llévate una petición para tu asistente. Esta práctica se resuelve aquí mismo y no necesita acceder a tu equipo.",
+      "url": "https://agent-guide-claude-codex.com/diagnostico",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Elige una mejora para tu agente | Agent Lab",
+      "description": "Identifica el error que más se repite y llévate una petición para tu asistente. Esta práctica se resuelve aquí mismo y no necesita acceder a tu equipo.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Elige una mejora para tu agente",
+        "description": "Identifica el error que más se repite y llévate una petición para tu asistente. Esta práctica se resuelve aquí mismo y no necesita acceder a tu equipo.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

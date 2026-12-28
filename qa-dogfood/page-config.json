@@ -3,37 +3,55 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "qa-dogfood",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "QA | Claude/Codex Agent Lab",
-    "description": "La guía debe enseñar a no cerrar por intuición: auditar, corregir, rerun, probar navegador y documentar evidencia.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/qa-dogfood"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Prueba la página como la usaría un alumno | Agent Lab",
+    "description": "Una página puede cargar sin errores y aun así impedir aprender. Recorre una tarea completa y convierte cada fallo en una prueba repetible.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/qa-dogfood",
+    "openGraph": {
+      "title": "Prueba la página como la usaría un alumno | Agent Lab",
+      "description": "Una página puede cargar sin errores y aun así impedir aprender. Recorre una tarea completa y convierte cada fallo en una prueba repetible.",
+      "url": "https://agent-guide-claude-codex.com/qa-dogfood",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Prueba la página como la usaría un alumno | Agent Lab",
+      "description": "Una página puede cargar sin errores y aun así impedir aprender. Recorre una tarea completa y convierte cada fallo en una prueba repetible.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Prueba la página como la usaría un alumno",
+        "description": "Una página puede cargar sin errores y aun así impedir aprender. Recorre una tarea completa y convierte cada fallo en una prueba repetible.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }

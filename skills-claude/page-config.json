@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "skills-claude",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Crea una skill para revisar enlaces | Agent Lab",
+    "description": "Convierte una revisión repetitiva en un comando de Claude Code. Prueba cuándo debe activarse y qué hacer si se equivoca.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/skills-claude",
+    "openGraph": {
+      "title": "Crea una skill para revisar enlaces | Agent Lab",
+      "description": "Convierte una revisión repetitiva en un comando de Claude Code. Prueba cuándo debe activarse y qué hacer si se equivoca.",
+      "url": "https://agent-guide-claude-codex.com/skills-claude",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Crea una skill para revisar enlaces | Agent Lab",
+      "description": "Convierte una revisión repetitiva en un comando de Claude Code. Prueba cuándo debe activarse y qué hacer si se equivoca.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Crea una skill para revisar enlaces",
+        "description": "Convierte una revisión repetitiva en un comando de Claude Code. Prueba cuándo debe activarse y qué hacer si se equivoca.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "metodo-equipo",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "study-draft",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "Así trabajamos con agentes | Agent Lab",
+    "description": "Pasa de «arregla la web» a un encargo que otra persona pueda comprobar. Vamos a usar el método de nuestro equipo con un taller ficticio.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/metodo-equipo",
+    "openGraph": {
+      "title": "Así trabajamos con agentes | Agent Lab",
+      "description": "Pasa de «arregla la web» a un encargo que otra persona pueda comprobar. Vamos a usar el método de nuestro equipo con un taller ficticio.",
+      "url": "https://agent-guide-claude-codex.com/metodo-equipo",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Así trabajamos con agentes | Agent Lab",
+      "description": "Pasa de «arregla la web» a un encargo que otra persona pueda comprobar. Vamos a usar el método de nuestro equipo con un taller ficticio.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Así trabajamos con agentes",
+        "description": "Pasa de «arregla la web» a un encargo que otra persona pueda comprobar. Vamos a usar el método de nuestro equipo con un taller ficticio.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
+    ]
+  }
+}

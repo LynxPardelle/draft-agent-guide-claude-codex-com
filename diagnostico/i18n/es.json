@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "diagnostico",
+  "lang": "es",
+  "dictionary": {
+    "ui.common.noResults": "No encontramos esa lección. Prueba otra palabra."
+  }
+}

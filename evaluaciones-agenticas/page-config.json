@@ -3,37 +3,55 @@
   "domain": "agent-guide-claude-codex.com",
   "pageId": "evaluaciones-agenticas",
   "rootIds": [
-    "skipToMainLink",
-    "studyPage"
+    "masthead",
+    "studyMain",
+    "footer"
   ],
   "modalRootIds": [
-    "topicVisualModalRoot",
-    "topicMascotModalRoot"
+    "diagramPanel"
   ],
   "metadata": {
     "status": "study-draft",
-    "source": "Sintesis propia basada en aprendizaje revisado y documentacion publica relacionada.",
-    "publicationSafety": "Review privacy, links, permissions, and sensitive material before publication."
+    "source": "Agent Lab · 28 de diciembre de 2026"
   },
   "seo": {
-    "title": "Evals agenticas | Claude/Codex Agent Lab",
-    "description": "Más allá de quizzes: evaluar agentes implica casos, rubricas, regresiones, juez humano o modelo, y criterios que detecten fallos de razonamiento, seguridad y ejecución.",
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/evaluaciones-agenticas"
-  },
-  "analytics": {
-    "sectionIds": [
-      "hero",
-      "conceptos",
-      "ejemplo",
-      "practica",
-      "fuentes"
+    "title": "Mide si tu agente mejoró de verdad | Agent Lab",
+    "description": "Compara dos versiones de una skill con las mismas entradas. Detecta si resolviste un fallo a costa de romper un caso que ya funcionaba.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
     ],
-    "scrollMilestones": [
-      25,
-      50,
-      75,
-      100
+    "robots": "noindex,nofollow",
+    "canonical": "https://agent-guide-claude-codex.com/evaluaciones-agenticas",
+    "openGraph": {
+      "title": "Mide si tu agente mejoró de verdad | Agent Lab",
+      "description": "Compara dos versiones de una skill con las mismas entradas. Detecta si resolviste un fallo a costa de romper un caso que ya funcionaba.",
+      "url": "https://agent-guide-claude-codex.com/evaluaciones-agenticas",
+      "type": "website"
+    },
+    "twitter": {
+      "title": "Mide si tu agente mejoró de verdad | Agent Lab",
+      "description": "Compara dos versiones de una skill con las mismas entradas. Detecta si resolviste un fallo a costa de romper un caso que ya funcionaba.",
+      "card": "summary"
+    }
+  },
+  "structuredData": {
+    "entries": [
+      {
+        "@context": "https://schema.org",
+        "@type": "LearningResource",
+        "name": "Mide si tu agente mejoró de verdad",
+        "description": "Compara dos versiones de una skill con las mismas entradas. Detecta si resolviste un fallo a costa de romper un caso que ya funcionaba.",
+        "learningResourceType": "Guía práctica",
+        "inLanguage": "es",
+        "dateModified": "2026-12-28"
+      }
     ]
   }
 }
