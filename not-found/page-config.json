@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "not-found",
+  "rootIds": [
+    "masthead",
+    "studyMain",
+    "footer"
+  ],
+  "modalRootIds": [],
+  "metadata": {
+    "status": "published",
+    "source": "Agent Lab · 28 de diciembre de 2026"
+  },
+  "seo": {
+    "title": "No encontramos esa página | Agent Lab",
+    "description": "Revisa la dirección o elige una lección en el índice de Agent Lab.",
+    "keywords": [
+      "Claude Code",
+      "Codex",
+      "skills",
+      "agentes de IA",
+      "MCP",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "SKILL.md"
+    ],
+    "robots": "noindex,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/404",
+    "openGraph": {
+      "title": "No encontramos esa página | Agent Lab",
+      "description": "Revisa la dirección o elige una lección en el índice de Agent Lab.",
+      "url": "https://agentlab.zoolandingpage.com.mx/404",
+      "type": "website",
+      "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
+    },
+    "twitter": {
+      "title": "No encontramos esa página | Agent Lab",
+      "description": "Revisa la dirección o elige una lección en el índice de Agent Lab.",
+      "card": "summary"
+    }
+  }
+}

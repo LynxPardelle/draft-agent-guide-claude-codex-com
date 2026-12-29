@@ -30,6 +30,19 @@ test('All share links point to the public guide and preserve each lesson path', 
   }
 });
 
+test('Unmatched paths stay on the guide without adding an error page to the lesson routes', () => {
+  const { notFoundPageId } = json('site-config.json');
+  assert.equal(notFoundPageId, 'not-found');
+  assert(!routes.some((route) => route.pageId === notFoundPageId));
+  const page = json(notFoundPageId + '/page-config.json');
+  assert.equal(page.seo.robots, 'noindex,follow');
+  assert.equal(page.structuredData, undefined);
+  const { components } = json(notFoundPageId + '/components.json');
+  for (const path of ['/indice', '/primera-practica']) {
+    assert(components.some((part) => part.config.href === path));
+  }
+});
+
 test('The index and tutor both reach every lesson', () => {
   assert.equal(paths.size, lessons.length + 2);
   const entries = json('indice/components.json').components;

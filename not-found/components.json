@@ -1,0 +1,559 @@
+{
+  "version": 1,
+  "domain": "agent-guide-claude-codex.com",
+  "pageId": "not-found",
+  "components": [
+    {
+      "id": "brand",
+      "type": "link",
+      "config": {
+        "id": "brand",
+        "text": "✳  Agent Lab",
+        "href": "/",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "800",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "1.45rem",
+          "letterSpacing": "-0.04em"
+        }
+      }
+    },
+    {
+      "id": "toc",
+      "type": "link",
+      "config": {
+        "id": "toc",
+        "text": "Índice",
+        "href": "/indice",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#211c30",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "skills",
+      "type": "link",
+      "config": {
+        "id": "skills",
+        "text": "Skills",
+        "href": "/skills-recomendados",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#211c30",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "news",
+      "type": "link",
+      "config": {
+        "id": "news",
+        "text": "Novedades",
+        "href": "/novedades",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#211c30",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "coach",
+      "type": "link",
+      "config": {
+        "id": "coach",
+        "text": "Tutor IA",
+        "href": "/tutor-ia",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "textDecoration": "none",
+          "fontSize": "clamp(0.91rem,1.5vw,1rem)"
+        }
+      }
+    },
+    {
+      "id": "navLinks",
+      "type": "container",
+      "config": {
+        "id": "navLinks",
+        "tag": "nav",
+        "components": [
+          "toc",
+          "skills",
+          "news",
+          "coach"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "clamp(14px,3vw,34px)"
+        }
+      }
+    },
+    {
+      "id": "navigation",
+      "type": "container",
+      "config": {
+        "id": "navigation",
+        "tag": "div",
+        "components": [
+          "brand",
+          "navLinks"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(1160px, 90%)",
+          "margin": "0 auto",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "0 18px",
+          "justifyContent": "space-between",
+          "padding": "clamp(7px,1.55vw,18px) 0"
+        }
+      }
+    },
+    {
+      "id": "masthead",
+      "type": "container",
+      "config": {
+        "id": "masthead",
+        "tag": "header",
+        "components": [
+          "navigation"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "background": "#fff5e9",
+          "borderBottom": "1px solid #e3d7cd"
+        }
+      }
+    },
+    {
+      "id": "missingLabel",
+      "type": "text",
+      "config": {
+        "id": "missingLabel",
+        "tag": "p",
+        "text": "Agent Lab  /  Error 404",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#5633b4",
+          "fontSize": "0.78rem",
+          "lineHeight": "1.5",
+          "fontWeight": "750",
+          "textTransform": "uppercase",
+          "letterSpacing": "0.115em"
+        }
+      }
+    },
+    {
+      "id": "missingTitle",
+      "type": "text",
+      "config": {
+        "id": "missingTitle",
+        "tag": "h1",
+        "text": "No encontramos esa página",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#211c30",
+          "fontSize": "clamp(2.4rem,5vw,4.5rem)",
+          "lineHeight": "1.04",
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontWeight": "500",
+          "letterSpacing": "-0.045em",
+          "textWrap": "balance"
+        }
+      }
+    },
+    {
+      "id": "missingHint",
+      "type": "text",
+      "config": {
+        "id": "missingHint",
+        "tag": "p",
+        "text": "Revisa la dirección o elige una lección en el índice de Agent Lab.",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#514d60",
+          "fontSize": "clamp(1.1rem,1.6vw,1.3rem)",
+          "lineHeight": "1.55",
+          "maxWidth": "60ch"
+        }
+      }
+    },
+    {
+      "id": "missingIndex",
+      "type": "link",
+      "config": {
+        "id": "missingIndex",
+        "text": "Buscar en el índice",
+        "href": "/indice",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "48px",
+          "color": "#fff",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "justifyContent": "center",
+          "padding": "11px 20px",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "1rem",
+          "textDecoration": "none",
+          "borderRadius": "9px",
+          "border": "1px solid #5633b4",
+          "background": "#5633b4",
+          "cursor": "pointer",
+          "textAlign": "left"
+        }
+      }
+    },
+    {
+      "id": "missingPractice",
+      "type": "link",
+      "config": {
+        "id": "missingPractice",
+        "text": "Empezar la primera práctica",
+        "href": "/primera-practica",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "48px",
+          "color": "#5633b4",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "justifyContent": "center",
+          "padding": "11px 20px",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "fontSize": "1rem",
+          "textDecoration": "none",
+          "borderRadius": "9px",
+          "border": "1px solid #5633b4",
+          "background": "#fffdf9",
+          "cursor": "pointer",
+          "textAlign": "left"
+        }
+      }
+    },
+    {
+      "id": "missingActions",
+      "type": "container",
+      "config": {
+        "id": "missingActions",
+        "tag": "div",
+        "components": [
+          "missingIndex",
+          "missingPractice"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "12px"
+        }
+      }
+    },
+    {
+      "id": "missingPage",
+      "type": "container",
+      "config": {
+        "id": "missingPage",
+        "tag": "div",
+        "components": [
+          "missingLabel",
+          "missingTitle",
+          "missingHint",
+          "missingActions"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(840px, 89%)",
+          "margin": "0 auto",
+          "display": "grid",
+          "gridTemplateColumns": "minmax(0,1fr)",
+          "gap": "24px",
+          "padding": "clamp(48px, 10vw, 128px) 0"
+        }
+      }
+    },
+    {
+      "id": "studyMain",
+      "type": "container",
+      "config": {
+        "id": "studyMain",
+        "tag": "main",
+        "components": [
+          "missingPage"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "fontFamily": "\"Segoe UI\", system-ui, sans-serif",
+          "background": "#fffdf9",
+          "color": "#211c30"
+        },
+        "tabIndex": -1
+      }
+    },
+    {
+      "id": "footHome",
+      "type": "link",
+      "config": {
+        "id": "footHome",
+        "text": "✳  Agent Lab",
+        "href": "/",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px",
+          "fontSize": "1.25rem",
+          "textDecoration": "none"
+        }
+      }
+    },
+    {
+      "id": "footIndex",
+      "type": "link",
+      "config": {
+        "id": "footIndex",
+        "text": "Índice",
+        "href": "/indice",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "footLibrary",
+      "type": "link",
+      "config": {
+        "id": "footLibrary",
+        "text": "Fuentes",
+        "href": "/biblioteca",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "footTutor",
+      "type": "link",
+      "config": {
+        "id": "footTutor",
+        "text": "Tutor IA",
+        "href": "/tutor-ia",
+        "classes": "ank-filterHover-brightnessSD0_88ED ank-outlineOffsetFocus-4px",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "inline-flex",
+          "alignItems": "center",
+          "minHeight": "44px",
+          "color": "white",
+          "fontWeight": "650",
+          "lineHeight": "1.4",
+          "textUnderlineOffset": "4px"
+        }
+      }
+    },
+    {
+      "id": "footNav",
+      "type": "container",
+      "config": {
+        "id": "footNav",
+        "tag": "div",
+        "components": [
+          "footIndex",
+          "footLibrary",
+          "footTutor"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "22px"
+        }
+      }
+    },
+    {
+      "id": "date",
+      "type": "text",
+      "config": {
+        "id": "date",
+        "tag": "p",
+        "text": "28 de diciembre de 2026",
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "margin": "0",
+          "color": "#d9d0eb",
+          "fontSize": "0.95rem",
+          "lineHeight": "1.67"
+        }
+      }
+    },
+    {
+      "id": "footContent",
+      "type": "container",
+      "config": {
+        "id": "footContent",
+        "tag": "div",
+        "components": [
+          "footHome",
+          "footNav",
+          "date"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "width": "min(1160px, 90%)",
+          "margin": "0 auto",
+          "display": "flex",
+          "flexWrap": "wrap",
+          "alignItems": "center",
+          "gap": "12px",
+          "padding": "32px 0",
+          "justifyContent": "space-between"
+        }
+      }
+    },
+    {
+      "id": "footer",
+      "type": "container",
+      "config": {
+        "id": "footer",
+        "tag": "footer",
+        "components": [
+          "footContent"
+        ],
+        "styles": {
+          "minWidth": "0",
+          "boxSizing": "border-box",
+          "overflowWrap": "anywhere",
+          "background": "#211c30"
+        }
+      }
+    }
+  ]
+}

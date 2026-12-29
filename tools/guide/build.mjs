@@ -1092,19 +1092,35 @@ function markdown(l) {
     out.push('## Fuentes', l.links.map((s) => '- [' + s.label + '](' + s.url + ')').join('\n'));
   return out.join('\n\n');
 }
+const missingTitle = 'No encontramos esa página';
+const missingSummary = 'Revisa la dirección o elige una lección en el índice de Agent Lab.';
+function missingPage() {
+  return [
+    box('missingPage', [
+      txt('missingLabel', 'Agent Lab  /  Error 404', kicker),
+      txt('missingTitle', missingTitle, display, 'h1'),
+      txt('missingHint', missingSummary, lead),
+      box('missingActions', [
+        link('missingIndex', 'Buscar en el índice', '/indice', primary),
+        link('missingPractice', 'Empezar la primera práctica', '/primera-practica', action),
+      ], row),
+    ], { ...narrow, ...stack('24px'), padding: 'clamp(48px, 10vw, 128px) 0' }),
+  ];
+}
 function buildPage(pageId) {
   list = [];
   ids = new Set();
   modalIds = [];
   const isHome = pageId === 'default',
-    isIndex = pageId === 'indice';
-  const h = isHome ? homeTitle : isIndex ? 'Índice de estudio' : title(pageId);
-  const description = isHome ? homeSummary : isIndex ? indexSummary : catalog[pageId].summary;
+    isIndex = pageId === 'indice',
+    isMissing = pageId === site.notFoundPageId;
+  const h = isMissing ? missingTitle : isHome ? homeTitle : isIndex ? 'Índice de estudio' : title(pageId);
+  const description = isMissing ? missingSummary : isHome ? homeSummary : isIndex ? indexSummary : catalog[pageId].summary;
   const rootIds = [
     head(),
     box(
       'studyMain',
-      isHome ? home() : isIndex ? indexPage() : chapter(pageId),
+      isMissing ? missingPage() : isHome ? home() : isIndex ? indexPage() : chapter(pageId),
       { fontFamily: sans, background: paper, color: ink },
       'main',
       undefined,
@@ -1112,7 +1128,7 @@ function buildPage(pageId) {
     ),
     foot(),
   ];
-  const canonical = site.site.seo.canonicalOrigin + url(pageId);
+  const canonical = site.site.seo.canonicalOrigin + (isMissing ? '/404' : url(pageId));
   const seoTitle = h + ' | ' + name;
   const meta = { version: 1, domain, pageId };
   for (const c of list)
@@ -1127,12 +1143,12 @@ function buildPage(pageId) {
       title: seoTitle,
       description,
       keywords: site.site.seo.keywords,
-      robots: site.site.seo.robots,
+      robots: isMissing ? 'noindex,follow' : site.site.seo.robots,
       canonical,
       openGraph: { title: seoTitle, description, url: canonical, type: 'website', image: cdn + 'lynx-guide-welcome.webp' },
       twitter: { title: seoTitle, description, card: 'summary' },
     },
-    structuredData: {
+    structuredData: isMissing ? undefined : {
       entries: [
         {
           '@context': 'https://schema.org',
@@ -1180,6 +1196,7 @@ function buildPage(pageId) {
     dictionary: { 'ui.common.noResults': 'No encontramos esa lección. Prueba otra palabra.' },
   });
 }
+site.notFoundPageId = 'not-found';
 site.routes = [
   { path: '/', pageId: 'default', label: 'Inicio' },
   { path: '/indice', pageId: 'indice', label: 'Índice' },
@@ -1215,6 +1232,7 @@ Object.assign(site.defaults.ui.loadingCurtain, {
   accent: purple,
 });
 for (const { pageId } of site.routes) buildPage(pageId);
+buildPage(site.notFoundPageId);
 write('site-config.json', site);
 write('variables.json', { version: 1, domain, pageId: 'allPages', variables: site.defaults });
 for (const l of items) write('materiales/lecciones/' + l.slug + '.md', markdown(l));
