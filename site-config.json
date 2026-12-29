@@ -298,7 +298,9 @@
       "siteName": "Agent Lab",
       "title": "Claude Code y Codex | Agent Lab",
       "description": "Aprende a trabajar con agentes de IA, crea tus propias skills y comprueba lo que hacen. Empieza con un ejercicio de cinco minutos.",
-      "canonicalOrigin": "https://agent-guide-claude-codex.com",
+      "canonicalOrigin": "https://agentlab.zoolandingpage.com.mx",
+      "enforceCanonicalHost": true,
+      "forceHttps": true,
       "openGraph": {
         "type": "website",
         "site_name": "Agent Lab"
@@ -316,7 +318,7 @@
         "CLAUDE.md",
         "SKILL.md"
       ],
-      "robots": "noindex,nofollow"
+      "robots": "index,follow"
     },
     "i18n": {
       "defaultLanguage": "es",
@@ -371,5 +373,11 @@
       "track": []
     }
   },
-  "aliases": []
+  "aliases": [
+    "agentlab.zoolandingpage.com.mx",
+    "chatgpt.zoolandingpage.com.mx",
+    "codex.zoolandingpage.com.mx",
+    "chatgptdesktop.zoolandingpage.com.mx",
+    "ia-aprendizaje.zoolandingpage.com.mx"
+  ]
 }

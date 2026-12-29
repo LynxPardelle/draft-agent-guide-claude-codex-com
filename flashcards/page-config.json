@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/flashcards",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/flashcards",
     "openGraph": {
       "title": "Tarjetas de repaso | Agent Lab",
       "description": "Elige un tema, responde en voz alta y comprueba tu razonamiento. Cambia de tarjeta cuando puedas justificar tu respuesta con un ejemplo.",
-      "url": "https://agent-guide-claude-codex.com/flashcards",
+      "url": "https://agentlab.zoolandingpage.com.mx/flashcards",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

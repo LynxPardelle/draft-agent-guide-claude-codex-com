@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/caso-web",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/caso-web",
     "openGraph": {
       "title": "Un botón que se corta en móvil | Agent Lab",
       "description": "Reproduce un fallo pequeño, pídele una corrección a tu agente y comprueba que la solución conserve el texto y el destino del botón.",
-      "url": "https://agent-guide-claude-codex.com/caso-web",
+      "url": "https://agentlab.zoolandingpage.com.mx/caso-web",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

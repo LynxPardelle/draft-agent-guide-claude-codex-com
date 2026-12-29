@@ -27,12 +27,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/mcp-avanzado",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/mcp-avanzado",
     "openGraph": {
       "title": "Verifica un servidor MCP y sus tareas largas | Agent Lab",
       "description": "Aprende a detectar incompatibilidades de versión y a seguir una tarea que sigue en marcha después de la primera respuesta.",
-      "url": "https://agent-guide-claude-codex.com/mcp-avanzado",
+      "url": "https://agentlab.zoolandingpage.com.mx/mcp-avanzado",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

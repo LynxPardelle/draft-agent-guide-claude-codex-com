@@ -1,5 +1,7 @@
 # Agent Lab authoring
 
+Share [Agent Lab](https://agentlab.zoolandingpage.com.mx/) and its lesson paths. Keep the draft identifier and asset paths under `agent-guide-claude-codex.com`. The five approved public hostnames live in `site-config.json`. Regenerate every page after a canonical origin change, then verify HTTPS redirects from secondary hosts with a lesson path and campaign query.
+
 This directory holds the lesson source and the native Zoolanding component generator. Edit the source modules, then run `node tools/guide/build.mjs` and `node --test tools/guide/guide.test.mjs` from the draft root. The build reads the shared site configuration and the existing default dialog settings. It refreshes the route manifest, shared loading preferences, page payloads, lesson Markdown, tutor prompts and example skills. The output must be reviewed and committed with its source. It needs no production script or new service.
 
 - `core.mjs` defines the ordered units, the date-sensitive overview and common lessons.

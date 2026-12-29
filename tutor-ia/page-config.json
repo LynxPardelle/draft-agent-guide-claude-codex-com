@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/tutor-ia",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/tutor-ia",
     "openGraph": {
       "title": "Convierte la guía en tu tutor de IA | Agent Lab",
       "description": "Comparte una lección con tu agente, resuelve un ejercicio a tu ritmo y llévate una recomendación que puedas comprobar en una sesión nueva.",
-      "url": "https://agent-guide-claude-codex.com/tutor-ia",
+      "url": "https://agentlab.zoolandingpage.com.mx/tutor-ia",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

@@ -14,6 +14,22 @@ const paths = new Set(routes.map((r) => r.path));
 const lessons = groups.flatMap((g) => g.slugs);
 const raw = 'https://raw.githubusercontent.com/LynxPardelle/draft-agent-guide-claude-codex-com/main/';
 
+test('All share links point to the public guide and preserve each lesson path', () => {
+  const site = json('site-config.json');
+  const origin = 'https://agentlab.zoolandingpage.com.mx';
+  const names = ['agentlab', 'chatgpt', 'codex', 'chatgptdesktop', 'ia-aprendizaje'];
+  assert.deepEqual(site.aliases.toSorted(), names.map((name) => name + '.zoolandingpage.com.mx').sort());
+  assert.equal(site.site.seo.canonicalOrigin, origin);
+  assert.equal(site.site.seo.enforceCanonicalHost, true);
+  assert.equal(site.site.seo.forceHttps, true);
+  for (const { pageId, path } of routes) {
+    const { seo } = json(pageId + '/page-config.json');
+    assert.equal(seo.canonical, origin + path);
+    assert.equal(seo.openGraph.url, seo.canonical);
+    assert.equal(seo.robots, 'index,follow');
+  }
+});
+
 test('The index and tutor both reach every lesson', () => {
   assert.equal(paths.size, lessons.length + 2);
   const entries = json('indice/components.json').components;
