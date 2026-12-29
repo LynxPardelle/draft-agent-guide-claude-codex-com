@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/mcp",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/mcp",
     "openGraph": {
       "title": "Conecta herramientas con MCP | Agent Lab",
       "description": "Distingue tres formas de ofrecerle información a un agente. Aprende a descubrir qué tiene conectado antes de añadir un servicio.",
-      "url": "https://agent-guide-claude-codex.com/mcp",
+      "url": "https://agentlab.zoolandingpage.com.mx/mcp",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

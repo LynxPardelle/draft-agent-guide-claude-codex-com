@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/novedades",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/novedades",
     "openGraph": {
       "title": "Qué cambió en Claude Code y Codex | Agent Lab",
       "description": "Edición del 28 de diciembre de 2026. Estas son las novedades que cambian cómo trabajamos, con la versión de referencia y una prueba para tu equipo.",
-      "url": "https://agent-guide-claude-codex.com/novedades",
+      "url": "https://agentlab.zoolandingpage.com.mx/novedades",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

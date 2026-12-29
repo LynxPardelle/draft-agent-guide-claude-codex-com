@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/codex-automatizaciones",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/codex-automatizaciones",
     "openGraph": {
       "title": "Programa una revisión sin publicar cambios | Agent Lab",
       "description": "Prepara una revisión semanal de enlaces. Define qué archivo revisar, dónde se ejecutará y cómo detectar si una tarea dejó de funcionar.",
-      "url": "https://agent-guide-claude-codex.com/codex-automatizaciones",
+      "url": "https://agentlab.zoolandingpage.com.mx/codex-automatizaciones",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

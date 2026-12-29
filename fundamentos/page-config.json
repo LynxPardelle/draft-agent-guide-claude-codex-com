@@ -27,12 +27,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/fundamentos",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/fundamentos",
     "openGraph": {
       "title": "Tu primer encargo a un agente | Agent Lab",
       "description": "Convierte una petición imprecisa en un resultado que puedas comprobar, incluso si nunca has programado.",
-      "url": "https://agent-guide-claude-codex.com/fundamentos",
+      "url": "https://agentlab.zoolandingpage.com.mx/fundamentos",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

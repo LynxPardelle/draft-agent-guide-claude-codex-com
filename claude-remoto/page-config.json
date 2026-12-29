@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/claude-remoto",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/claude-remoto",
     "openGraph": {
       "title": "Claude Code desde el teléfono o la nube | Agent Lab",
       "description": "Elige dónde se ejecutará tu tarea. Puedes continuar una sesión que depende de tu computadora o iniciar otra en la nube para trabajar con la laptop cerrada.",
-      "url": "https://agent-guide-claude-codex.com/claude-remoto",
+      "url": "https://agentlab.zoolandingpage.com.mx/claude-remoto",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/caso-editorial",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/caso-editorial",
     "openGraph": {
       "title": "De una ficha a un artículo verificable | Agent Lab",
       "description": "Prepara una nota sobre un taller ficticio. Aprende a detectar afirmaciones inventadas y a revisar la portada tanto en el listado como en el artículo.",
-      "url": "https://agent-guide-claude-codex.com/caso-editorial",
+      "url": "https://agentlab.zoolandingpage.com.mx/caso-editorial",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

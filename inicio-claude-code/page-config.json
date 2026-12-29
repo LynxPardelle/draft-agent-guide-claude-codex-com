@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/inicio-claude-code",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/inicio-claude-code",
     "openGraph": {
       "title": "Tu primera sesión con Claude Code | Agent Lab",
       "description": "Abre un proyecto de prueba y descubre si su enlace hace lo que promete. Aprenderás a separar lo que Claude leyó de lo que logró comprobar.",
-      "url": "https://agent-guide-claude-codex.com/inicio-claude-code",
+      "url": "https://agentlab.zoolandingpage.com.mx/inicio-claude-code",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

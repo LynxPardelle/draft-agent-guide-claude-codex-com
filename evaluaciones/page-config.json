@@ -27,12 +27,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/evaluaciones",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/evaluaciones",
     "openGraph": {
       "title": "Cómo saber si tu agente mejoró | Agent Lab",
       "description": "Crea una pequeña evaluación con casos normales, incompletos y contradictorios. Usa la misma prueba después de cambiar una instrucción.",
-      "url": "https://agent-guide-claude-codex.com/evaluaciones",
+      "url": "https://agentlab.zoolandingpage.com.mx/evaluaciones",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
