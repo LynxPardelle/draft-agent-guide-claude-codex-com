@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/skills-codex",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/skills-codex",
     "openGraph": {
       "title": "Crea y prueba tu primera skill en Codex | Agent Lab",
       "description": "Convierte una revisión de enlaces en una rutina que tu agente pueda repetir. Comprueba que encuentra un fallo conocido y que sabe cuándo dejar la rutina de lado.",
-      "url": "https://agent-guide-claude-codex.com/skills-codex",
+      "url": "https://agentlab.zoolandingpage.com.mx/skills-codex",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },

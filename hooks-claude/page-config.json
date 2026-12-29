@@ -25,12 +25,12 @@
       "CLAUDE.md",
       "SKILL.md"
     ],
-    "robots": "noindex,nofollow",
-    "canonical": "https://agent-guide-claude-codex.com/hooks-claude",
+    "robots": "index,follow",
+    "canonical": "https://agentlab.zoolandingpage.com.mx/hooks-claude",
     "openGraph": {
       "title": "Tu primer hook en Claude Code | Agent Lab",
       "description": "Haz que una sesión nueva reciba una consigna de prueba. Aprende a comprobar cuándo se ejecuta un comando automático y cómo retirarlo.",
-      "url": "https://agent-guide-claude-codex.com/hooks-claude",
+      "url": "https://agentlab.zoolandingpage.com.mx/hooks-claude",
       "type": "website",
       "image": "https://assets.zoolandingpage.com.mx/agent-guide-claude-codex.com/shared/draft-assets/lynx-guide-welcome.webp"
     },
